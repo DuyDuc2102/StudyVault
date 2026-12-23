@@ -223,16 +223,22 @@ describe('grading & normalization', () => {
   });
 });
 
-describe('Triết học Mác – Lênin seed dataset', () => {
-  it('contains only the real Triết học space with 1,130 deduplicated questions and 54 locked options', () => {
+describe('Seed dataset', () => {
+  it('contains Triết học (1,130 deduplicated questions, 54 locked options) and Toán Cao Cấp spaces', () => {
     const vault = createSeedVault();
     expect(vault.spaces.some((s) => s.id === 'space_starter')).toBe(false);
-    expect(vault.spaces.map((s) => s.id)).toEqual(['space_triet_gk1']);
+    expect(vault.spaces.map((s) => s.id)).toEqual(['space_triet_gk1', 'space_toan_cc1']);
     const quiz = vault.items.find((i) => i.id === 'item_triet_ngan_hang')?.quiz;
     expect(quiz).toBeDefined();
     expect(quiz!.sections.length).toBe(3);
     const allQs = quiz!.sections.flatMap((s) => s.questions);
     expect(allQs.length).toBe(1130);
     expect(allQs.filter((q) => q.lockOptions).length).toBe(54);
+    const toanItems = vault.items.filter((i) => i.spaceId === 'space_toan_cc1');
+    expect(toanItems.map((i) => i.id)).toEqual([
+      'item_toan_cc1_app',
+      'item_toan_cc1_giaotrinh',
+      'item_toan_cc1_casio',
+    ]);
   });
 });
