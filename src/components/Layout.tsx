@@ -1,7 +1,6 @@
 import React, { useEffect } from 'react';
 import { Link, useLocation, useNavigate } from 'react-router';
 import {
-  BookOpen,
   Bot,
   FolderKanban,
   Home,
@@ -49,9 +48,11 @@ export const Layout: React.FC<{ children: React.ReactNode; fullWidth?: boolean }
       <header className="sticky top-0 z-40 h-14 bg-surface/95 backdrop-blur border-b border-border sv-no-print">
         <div className="h-full max-w-7xl mx-auto px-3 sm:px-6 flex items-center justify-between gap-2">
           <Link to="/" className="flex items-center gap-2 font-semibold text-base text-text shrink-0">
-            <span className="w-7 h-7 rounded-md bg-accent text-white flex items-center justify-center">
-              <BookOpen className="w-4 h-4" />
-            </span>
+            <img
+              src="./logo.webp"
+              alt="StudyVault"
+              className="w-8 h-8 rounded-md object-cover border border-border"
+            />
             <span>{t('app.name')}</span>
           </Link>
 
