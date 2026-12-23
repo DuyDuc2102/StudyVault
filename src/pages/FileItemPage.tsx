@@ -1,17 +1,29 @@
-import React, { useEffect, useRef, useState } from 'react';
+import React, { useCallback, useEffect, useMemo, useRef, useState } from 'react';
 import { Link, useNavigate, useParams } from 'react-router';
-import { ArrowLeft, Download, ExternalLink, FileCode2, FileText, Link2, Upload } from 'lucide-react';
+import {
+  ArrowLeft,
+  Download,
+  ExternalLink,
+  FileCode2,
+  FileText,
+  Link2,
+  Maximize2,
+  Minimize2,
+  Upload,
+} from 'lucide-react';
 import { EmptyState } from '../components/ui/Badge';
 import { Button } from '../components/ui/Button';
 import { useNotify } from '../components/ui/Toast';
 import { getFileBlob, saveFileBlob } from '../lib/fileDb';
 import { randomId } from '../lib/text';
 import { useVaultStore } from '../store/useVaultStore';
+import { useTheme } from '../theme/ThemeProvider';
 
 export const FileItemPage: React.FC = () => {
   const { spaceSlug, itemSlug } = useParams();
   const navigate = useNavigate();
   const { vault, updateItem, pushRecent } = useVaultStore();
+  const { resolved } = useTheme();
   const { notify } = useNotify();
 
   const space = vault.spaces.find((s) => s.slug === spaceSlug);
@@ -20,7 +32,30 @@ export const FileItemPage: React.FC = () => {
   const [objectUrl, setObjectUrl] = useState<string | null>(null);
   const [htmlContent, setHtmlContent] = useState<string | null>(null);
   const [loading, setLoading] = useState(false);
+  const [fullscreen, setFullscreen] = useState(false);
   const fileRef = useRef<HTMLInputElement>(null);
+  const iframeRef = useRef<HTMLIFrameElement>(null);
+
+  const syncTheme = useCallback(() => {
+    try {
+      iframeRef.current?.contentWindow?.postMessage({ type: 'sv-theme', theme: resolved }, '*');
+    } catch {
+      // ignore cross-origin postMessage errors
+    }
+  }, [resolved]);
+
+  useEffect(() => {
+    syncTheme();
+  }, [syncTheme]);
+
+  useEffect(() => {
+    if (!fullscreen) return;
+    const onKey = (e: KeyboardEvent) => {
+      if (e.key === 'Escape') setFullscreen(false);
+    };
+    window.addEventListener('keydown', onKey);
+    return () => window.removeEventListener('keydown', onKey);
+  }, [fullscreen]);
 
   useEffect(() => {
     if (space && item) {
@@ -59,6 +94,14 @@ export const FileItemPage: React.FC = () => {
       if (activeUrl) URL.revokeObjectURL(activeUrl);
     };
   }, [item?.file?.fileId, item?.type]);
+
+  const staticHtmlSrc = useMemo(() => {
+    if (!item || item.type !== 'html' || !item.url || item.file?.fileId) return null;
+    const sep = item.url.includes('?') ? '&' : '?';
+    return `${item.url}${sep}theme=${resolved}`;
+    // Keep initial theme in URL; live theme changes go through postMessage so the iframe doesn't reload
+    // eslint-disable-next-line react-hooks/exhaustive-deps
+  }, [item?.id, item?.type, item?.url, item?.file?.fileId]);
 
   if (!space || !item) {
     return (
@@ -129,8 +172,18 @@ export const FileItemPage: React.FC = () => {
     );
   }
 
+  const pdfSrc = objectUrl ?? (!item.file?.fileId && item.type === 'pdf' ? item.url ?? null : null);
+  const canUpload = !item.url || Boolean(item.file);
+  const openTabHref = item.url ?? null;
+
   return (
-    <div className="flex flex-col h-[calc(100vh-7.5rem)] space-y-3">
+    <div
+      className={
+        fullscreen
+          ? 'fixed inset-0 z-50 bg-bg p-3 flex flex-col gap-3'
+          : 'flex flex-col h-[calc(100vh-8.5rem)] md:h-[calc(100vh-4rem)] gap-3'
+      }
+    >
       <div className="flex flex-wrap items-center justify-between gap-2 pb-2 border-b border-border shrink-0">
         <div className="min-w-0">
           <Link to={`/s/${space.slug}`} className="inline-flex items-center gap-1 text-xs text-muted hover:text-text">
@@ -141,44 +194,82 @@ export const FileItemPage: React.FC = () => {
             {item.title}
           </h1>
         </div>
-        <div className="flex items-center gap-2">
-          <input
-            ref={fileRef}
-            type="file"
-            accept={item.type === 'pdf' ? 'application/pdf,.pdf' : 'text/html,.html,.htm'}
-            className="hidden"
-            onChange={(e) => {
-              const f = e.target.files?.[0];
-              if (f) handleUpload(f);
-              e.target.value = '';
-            }}
-          />
-          <Button variant="secondary" size="sm" onClick={() => fileRef.current?.click()}>
-            <Upload className="w-4 h-4" /> {item.file ? 'Thay file' : 'Tải file lên'}
-          </Button>
-          {item.type === 'pdf' && objectUrl && item.file?.allowDownload !== false && (
+        <div className="flex flex-wrap items-center gap-2">
+          {canUpload && (
+            <>
+              <input
+                ref={fileRef}
+                type="file"
+                accept={item.type === 'pdf' ? 'application/pdf,.pdf' : 'text/html,.html,.htm'}
+                className="hidden"
+                onChange={(e) => {
+                  const f = e.target.files?.[0];
+                  if (f) handleUpload(f);
+                  e.target.value = '';
+                }}
+              />
+              <Button variant="secondary" size="sm" onClick={() => fileRef.current?.click()}>
+                <Upload className="w-4 h-4" /> {item.file ? 'Thay file' : 'Tải file lên'}
+              </Button>
+            </>
+          )}
+          {item.type === 'pdf' && pdfSrc && item.file?.allowDownload !== false && (
             <a
-              href={objectUrl}
+              href={pdfSrc}
               download={item.file?.fileName || `${item.slug}.pdf`}
               className="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-md border border-border bg-surface text-xs font-medium hover:bg-surface-2"
             >
               <Download className="w-4 h-4" /> Tải về
             </a>
           )}
+          {openTabHref && (
+            <a
+              href={openTabHref}
+              target="_blank"
+              rel="noopener noreferrer"
+              className="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-md border border-border bg-surface text-xs font-medium hover:bg-surface-2"
+            >
+              <ExternalLink className="w-4 h-4" /> Mở tab mới
+            </a>
+          )}
+          <Button
+            variant="secondary"
+            size="sm"
+            onClick={() => setFullscreen((v) => !v)}
+            aria-label={fullscreen ? 'Thu nhỏ' : 'Toàn màn hình'}
+          >
+            {fullscreen ? (
+              <>
+                <Minimize2 className="w-4 h-4" /> Thu nhỏ
+              </>
+            ) : (
+              <>
+                <Maximize2 className="w-4 h-4" /> Toàn màn hình
+              </>
+            )}
+          </Button>
         </div>
       </div>
 
-      <div className="flex-1 bg-surface border border-border rounded-lg overflow-hidden">
+      <div className="flex-1 min-h-0 bg-surface border border-border rounded-lg overflow-hidden">
         {loading ? (
           <div className="h-full flex items-center justify-center text-sm text-muted">Đang tải tài liệu…</div>
-        ) : item.type === 'pdf' && objectUrl ? (
-          <iframe src={objectUrl} title={item.title} className="w-full h-full border-0" />
+        ) : item.type === 'pdf' && pdfSrc ? (
+          <iframe src={pdfSrc} title={item.title} className="w-full h-full border-0" />
         ) : item.type === 'html' && htmlContent !== null ? (
           <iframe
             srcDoc={htmlContent}
             sandbox="allow-scripts"
             title={item.title}
             className="w-full h-full border-0 bg-white"
+          />
+        ) : item.type === 'html' && staticHtmlSrc ? (
+          <iframe
+            ref={iframeRef}
+            src={staticHtmlSrc}
+            onLoad={syncTheme}
+            title={item.title}
+            className="w-full h-full border-0 bg-bg"
           />
         ) : (
           <div className="h-full flex items-center justify-center p-6">

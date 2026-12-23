@@ -41,7 +41,15 @@ function loadVault(): VaultStore {
         existingTrietItem?.quiz?.sections.reduce((acc, s) => acc + s.questions.length, 0) ?? 0;
       const needsTrietDedup = existingTrietCount === 1149 || existingTrietCount === 1030;
 
-      if (!hadDemoSpace && !hadDemoItem && !needsTrietLogo && !needsTrietRename && !needsTrietDedup) {
+      const needsToanCcMigration = localStorage.getItem('sv.migrated.toan_cc1') !== '1';
+      if (
+        !hadDemoSpace &&
+        !hadDemoItem &&
+        !needsTrietLogo &&
+        !needsTrietRename &&
+        !needsTrietDedup &&
+        !needsToanCcMigration
+      ) {
         return parsed;
       }
 
@@ -67,10 +75,27 @@ function loadVault(): VaultStore {
         });
 
       if (!hasTrietSpace) {
-        spaces.unshift(...seed.spaces);
+        spaces.unshift(seedSpace);
       }
       if (!hasTrietItem) {
-        items.unshift(...seed.items);
+        items.unshift(seedItem);
+      }
+      if (needsToanCcMigration) {
+        const toanSpace = seed.spaces.find((s) => s.id === 'space_toan_cc1');
+        if (toanSpace && !spaces.some((s) => s.id === toanSpace.id)) {
+          spaces.push(toanSpace);
+        }
+        const toanSeedItems = seed.items.filter((i) => i.spaceId === 'space_toan_cc1');
+        for (const it of toanSeedItems) {
+          if (!items.some((existing) => existing.id === it.id)) {
+            items.push(it);
+          }
+        }
+        try {
+          localStorage.setItem('sv.migrated.toan_cc1', '1');
+        } catch {
+          // ignore
+        }
       }
       return { version: 1, spaces, items };
     }
