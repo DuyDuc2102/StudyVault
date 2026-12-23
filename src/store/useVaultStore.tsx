@@ -36,11 +36,17 @@ function loadVault(): VaultStore {
       const needsTrietRename =
         parsed.spaces.some((s) => s.id === 'space_triet_gk1' && s.title.includes('Giữa kỳ 1')) ||
         parsed.items.some((i) => i.id === 'item_triet_ngan_hang' && i.groupLabel.includes('Giữa kỳ 1'));
+      const existingTrietItem = parsed.items.find((i) => i.id === 'item_triet_ngan_hang');
+      const existingTrietCount =
+        existingTrietItem?.quiz?.sections.reduce((acc, s) => acc + s.questions.length, 0) ?? 0;
+      const needsTrietDedup = existingTrietCount === 1149;
 
-      if (!hadDemoSpace && !hadDemoItem && !needsTrietLogo && !needsTrietRename) {
+      if (!hadDemoSpace && !hadDemoItem && !needsTrietLogo && !needsTrietRename && !needsTrietDedup) {
         return parsed;
       }
 
+      const seedSpace = seed.spaces[0];
+      const seedItem = seed.items[0];
       const spaces = parsed.spaces
         .filter((s) => s.id !== DEMO_SPACE_ID)
         .map((s) => {
@@ -49,14 +55,16 @@ function loadVault(): VaultStore {
             ...s,
             icon: s.icon === '🏛️' ? './triet-logo.jpg' : s.icon,
             title: s.title.replace(' · Giữa kỳ 1', ''),
-            description: s.description.replace(' (Giữa kỳ 1)', ''),
+            description: needsTrietDedup ? seedSpace.description : s.description.replace(' (Giữa kỳ 1)', ''),
           };
         });
       const items = parsed.items
         .filter((i) => i.spaceId !== DEMO_SPACE_ID && !DEMO_ITEM_IDS.has(i.id))
-        .map((i) =>
-          i.id === 'item_triet_ngan_hang' ? { ...i, groupLabel: i.groupLabel.replace('Ôn thi Giữa kỳ 1', 'Ôn thi') } : i
-        );
+        .map((i) => {
+          if (i.id !== 'item_triet_ngan_hang') return i;
+          if (needsTrietDedup) return { ...seedItem, updatedAt: new Date().toISOString() };
+          return { ...i, groupLabel: i.groupLabel.replace('Ôn thi Giữa kỳ 1', 'Ôn thi') };
+        });
 
       if (!hasTrietSpace) {
         spaces.unshift(...seed.spaces);
