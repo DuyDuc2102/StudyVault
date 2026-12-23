@@ -15,7 +15,7 @@ import {
   RotateCcw,
   Upload,
 } from 'lucide-react';
-import { SpaceIcon } from '../components/SpaceIcon';
+import { isImageIcon, SpaceIcon } from '../components/SpaceIcon';
 import { Badge, EmptyState } from '../components/ui/Badge';
 import { Button } from '../components/ui/Button';
 import { ConfirmDialog } from '../components/ui/ConfirmDialog';
@@ -211,15 +211,21 @@ export const HomePage: React.FC = () => {
                   to={`/s/${space.slug}`}
                   className="group flex flex-col bg-surface border border-border rounded-lg overflow-hidden hover:border-accent/60 transition-colors"
                 >
-                  <div className={`h-28 ${p.softBg} flex items-center justify-between px-5 border-b border-border`}>
-                    <SpaceIcon
-                      icon={space.icon}
-                      alt={space.title}
-                      className="text-4xl select-none"
-                      imgClassName="w-16 h-16 rounded-lg object-cover border border-border shadow-sm bg-surface"
-                    />
-                    {renderVisibilityBadge(space)}
-                  </div>
+                  {isImageIcon(space.icon) ? (
+                    <div className="relative h-44 border-b border-border overflow-hidden bg-surface-2">
+                      <img
+                        src={space.icon}
+                        alt={space.title}
+                        className="absolute inset-0 w-full h-full object-cover object-center"
+                      />
+                      <div className="absolute top-3 right-3">{renderVisibilityBadge(space)}</div>
+                    </div>
+                  ) : (
+                    <div className={`h-28 ${p.softBg} flex items-center justify-between px-5 border-b border-border`}>
+                      <SpaceIcon icon={space.icon} alt={space.title} className="text-4xl select-none" />
+                      {renderVisibilityBadge(space)}
+                    </div>
+                  )}
                   <div className="p-4 flex-1 flex flex-col">
                     <h3 className="font-semibold text-base text-text group-hover:text-accent transition-colors line-clamp-1">
                       {space.title}
