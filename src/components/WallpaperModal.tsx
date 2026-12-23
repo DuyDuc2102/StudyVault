@@ -40,9 +40,33 @@ export const WallpaperModal: React.FC<WallpaperModalProps> = ({ open, onClose })
   const { config, setConfig, resetWallpaper } = useWallpaper();
   const { notify } = useNotify();
   const fileRef = useRef<HTMLInputElement>(null);
+  const [dragging, setDragging] = useState(false);
   const [urlInput, setUrlInput] = useState(
     config.mode === 'custom' && /^https?:\/\//i.test(config.customUrl) ? config.customUrl : ''
   );
+
+  const handleDragOver = (e: React.DragEvent) => {
+    e.preventDefault();
+    e.stopPropagation();
+    if (!dragging) setDragging(true);
+  };
+
+  const handleDragLeave = (e: React.DragEvent) => {
+    e.preventDefault();
+    e.stopPropagation();
+    if (e.currentTarget.contains(e.relatedTarget as Node | null)) return;
+    setDragging(false);
+  };
+
+  const handleDrop = (e: React.DragEvent) => {
+    e.preventDefault();
+    e.stopPropagation();
+    setDragging(false);
+    const file = e.dataTransfer.files?.[0];
+    if (file) {
+      handleUpload(file);
+    }
+  };
 
   const handleUpload = async (file: File) => {
     if (!file.type.startsWith('image/')) {
@@ -125,27 +149,41 @@ export const WallpaperModal: React.FC<WallpaperModalProps> = ({ open, onClose })
           </div>
         </div>
 
-        {/* Custom Image Upload or URL */}
+        {/* Custom Image Upload (Drag & Drop) or URL */}
         <div className="space-y-2.5 p-3.5 rounded-md bg-bg border border-border">
           <div className="text-xs font-semibold text-muted flex items-center gap-1.5">
             <Image className="w-3.5 h-3.5" /> Ảnh tuỳ chỉnh
           </div>
-          <div className="flex flex-wrap gap-2">
-            <input
-              ref={fileRef}
-              type="file"
-              accept="image/*"
-              className="hidden"
-              onChange={(e) => {
-                const f = e.target.files?.[0];
-                if (f) handleUpload(f);
-                e.target.value = '';
-              }}
-            />
-            <Button variant="secondary" size="sm" onClick={() => fileRef.current?.click()}>
-              <Upload className="w-4 h-4" /> Tải ảnh từ máy
-            </Button>
-          </div>
+          <input
+            ref={fileRef}
+            type="file"
+            accept="image/*"
+            className="hidden"
+            onChange={(e) => {
+              const f = e.target.files?.[0];
+              if (f) handleUpload(f);
+              e.target.value = '';
+            }}
+          />
+          <button
+            type="button"
+            onClick={() => fileRef.current?.click()}
+            onDragOver={handleDragOver}
+            onDragEnter={handleDragOver}
+            onDragLeave={handleDragLeave}
+            onDrop={handleDrop}
+            className={`w-full py-5 px-4 rounded-md border-2 border-dashed flex flex-col items-center justify-center gap-1.5 text-center transition-colors cursor-pointer ${
+              dragging
+                ? 'border-accent bg-accent-soft text-accent-text'
+                : 'border-border bg-surface hover:border-accent/60 text-muted hover:text-text'
+            }`}
+          >
+            <Upload className={`w-5 h-5 ${dragging ? 'text-accent' : ''}`} />
+            <span className="text-xs font-medium text-text">
+              {dragging ? 'Thả ảnh vào đây để cài làm hình nền' : 'Kéo & thả ảnh vào đây hoặc bấm để chọn file'}
+            </span>
+            <span className="text-[11px] text-muted">Hỗ trợ JPG, PNG, WebP (tự động nén cho vừa trình duyệt)</span>
+          </button>
           <div className="flex gap-2">
             <input
               type="url"
