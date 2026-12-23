@@ -17,18 +17,41 @@ import type {
 const VAULT_KEY = 'sv.store.v1';
 const PROGRESS_KEY = 'sv.progress.v1';
 
+const DEMO_SPACE_ID = 'space_starter';
+const DEMO_SPACE_SLUG = 'mau-khoi-dau';
+const DEMO_ITEM_IDS = new Set(['item_sample_quiz', 'item_sample_lesson', 'item_sample_link']);
+
 function loadVault(): VaultStore {
+  const seed = createSeedVault();
   try {
     const raw = localStorage.getItem(VAULT_KEY);
-    if (!raw) return createSeedVault();
+    if (!raw) return seed;
     const parsed = JSON.parse(raw) as VaultStore;
     if (parsed && parsed.version === 1 && Array.isArray(parsed.spaces) && Array.isArray(parsed.items)) {
-      return parsed;
+      const hadDemoSpace = parsed.spaces.some((s) => s.id === DEMO_SPACE_ID);
+      const hadDemoItem = parsed.items.some((i) => DEMO_ITEM_IDS.has(i.id));
+      const hasTrietSpace = parsed.spaces.some((s) => s.id === 'space_triet_gk1');
+      const hasTrietItem = parsed.items.some((i) => i.id === 'item_triet_ngan_hang');
+
+      if (!hadDemoSpace && !hadDemoItem) {
+        return parsed;
+      }
+
+      const spaces = parsed.spaces.filter((s) => s.id !== DEMO_SPACE_ID);
+      const items = parsed.items.filter((i) => i.spaceId !== DEMO_SPACE_ID && !DEMO_ITEM_IDS.has(i.id));
+
+      if (!hasTrietSpace) {
+        spaces.unshift(...seed.spaces);
+      }
+      if (!hasTrietItem) {
+        items.unshift(...seed.items);
+      }
+      return { version: 1, spaces, items };
     }
   } catch {
     // ignore corrupt storage and fall back to seed
   }
-  return createSeedVault();
+  return seed;
 }
 
 function loadProgress(): ProgressStore {
@@ -37,9 +60,22 @@ function loadProgress(): ProgressStore {
     if (!raw) return createEmptyProgress();
     const parsed = JSON.parse(raw) as ProgressStore;
     if (parsed && parsed.version === 1 && Array.isArray(parsed.attempts)) {
+      const nextWrong = { ...(parsed.wrongBank ?? {}) };
+      const nextSessions = { ...(parsed.sessions ?? {}) };
+      const nextRead = { ...(parsed.readingPositions ?? {}) };
+      for (const did of DEMO_ITEM_IDS) {
+        delete nextWrong[did];
+        delete nextSessions[did];
+        delete nextRead[did];
+      }
       return {
         ...createEmptyProgress(),
         ...parsed,
+        attempts: parsed.attempts.filter((a) => a.spaceId !== DEMO_SPACE_ID && !DEMO_ITEM_IDS.has(a.itemId)),
+        wrongBank: nextWrong,
+        sessions: nextSessions,
+        readingPositions: nextRead,
+        recent: (parsed.recent ?? []).filter((r) => r.spaceSlug !== DEMO_SPACE_SLUG),
       };
     }
   } catch {

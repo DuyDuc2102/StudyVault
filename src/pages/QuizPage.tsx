@@ -104,6 +104,8 @@ export const QuizPage: React.FC = () => {
   const [selectedSections, setSelectedSections] = useState<string[]>([]);
   const [mode, setMode] = useState<QuizMode>('practice');
   const [limitCount, setLimitCount] = useState<number>(0); // 0 = all
+  const [rangeFrom, setRangeFrom] = useState<string>('');
+  const [rangeTo, setRangeTo] = useState<string>('');
   const [shuffleQs, setShuffleQs] = useState(false);
   const [shuffleOpts, setShuffleOpts] = useState(false);
   const [timeMinutes, setTimeMinutes] = useState<number>(15);
@@ -223,8 +225,19 @@ export const QuizPage: React.FC = () => {
       ? opts.questionIds.map((id) => questionMap.get(id)).filter((x): x is NonNullable<typeof x> => Boolean(x))
       : allQuestions.filter((entry) => selectedSections.includes(entry.sectionKey));
 
+    if (!opts?.questionIds && selectedSections.length === 1) {
+      const fromNum = rangeFrom.trim() ? Number(rangeFrom) : null;
+      const toNum = rangeTo.trim() ? Number(rangeTo) : null;
+      if (fromNum !== null && Number.isFinite(fromNum)) {
+        pool = pool.filter((e) => e.q.n >= fromNum);
+      }
+      if (toNum !== null && Number.isFinite(toNum)) {
+        pool = pool.filter((e) => e.q.n <= toNum);
+      }
+    }
+
     if (pool.length === 0) {
-      notify('Hãy chọn ít nhất 1 phần có câu hỏi.', 'warning');
+      notify('Hãy chọn ít nhất 1 phần có câu hỏi trong khoảng đã chọn.', 'warning');
       return;
     }
 
@@ -381,7 +394,16 @@ export const QuizPage: React.FC = () => {
 
   // ----------------- VIEW: SETUP -----------------
   if (view === 'setup') {
-    const selectedCount = allQuestions.filter((e) => selectedSections.includes(e.sectionKey)).length;
+    const baseSelected = allQuestions.filter((e) => selectedSections.includes(e.sectionKey));
+    const singleSection = selectedSections.length === 1;
+    const fromNum = singleSection && rangeFrom.trim() ? Number(rangeFrom) : null;
+    const toNum = singleSection && rangeTo.trim() ? Number(rangeTo) : null;
+    const selectedCount = baseSelected.filter((e) => {
+      if (fromNum !== null && Number.isFinite(fromNum) && e.q.n < fromNum) return false;
+      if (toNum !== null && Number.isFinite(toNum) && e.q.n > toNum) return false;
+      return true;
+    }).length;
+    const singleSecMax = singleSection ? Math.max(1, ...baseSelected.map((e) => e.q.n)) : 1;
     return (
       <div className="max-w-3xl mx-auto space-y-6">
         <div className="flex flex-wrap items-center justify-between gap-3">
@@ -526,6 +548,35 @@ export const QuizPage: React.FC = () => {
                     className="w-full px-3 py-2 bg-bg border border-border rounded-md text-text"
                   />
                 </label>
+              )}
+
+              {singleSection && (
+                <>
+                  <label className="block">
+                    <span className="text-xs text-muted block mb-1">Từ câu (tuỳ chọn)</span>
+                    <input
+                      type="number"
+                      min={1}
+                      max={singleSecMax}
+                      value={rangeFrom}
+                      onChange={(e) => setRangeFrom(e.target.value)}
+                      placeholder="1"
+                      className="w-full px-3 py-2 bg-bg border border-border rounded-md text-text"
+                    />
+                  </label>
+                  <label className="block">
+                    <span className="text-xs text-muted block mb-1">Đến câu (tuỳ chọn)</span>
+                    <input
+                      type="number"
+                      min={1}
+                      max={singleSecMax}
+                      value={rangeTo}
+                      onChange={(e) => setRangeTo(e.target.value)}
+                      placeholder={String(singleSecMax)}
+                      className="w-full px-3 py-2 bg-bg border border-border rounded-md text-text"
+                    />
+                  </label>
+                </>
               )}
             </div>
             <div className="flex flex-wrap gap-5 mt-4 text-sm">
