@@ -15,6 +15,7 @@ import {
   RotateCcw,
   Upload,
 } from 'lucide-react';
+import { SpaceIcon } from '../components/SpaceIcon';
 import { Badge, EmptyState } from '../components/ui/Badge';
 import { Button } from '../components/ui/Button';
 import { ConfirmDialog } from '../components/ui/ConfirmDialog';
@@ -211,7 +212,12 @@ export const HomePage: React.FC = () => {
                   className="group flex flex-col bg-surface border border-border rounded-lg overflow-hidden hover:border-accent/60 transition-colors"
                 >
                   <div className={`h-28 ${p.softBg} flex items-center justify-between px-5 border-b border-border`}>
-                    <span className="text-4xl select-none">{space.icon || '📚'}</span>
+                    <SpaceIcon
+                      icon={space.icon}
+                      alt={space.title}
+                      className="text-4xl select-none"
+                      imgClassName="w-16 h-16 rounded-lg object-cover border border-border shadow-sm bg-surface"
+                    />
                     {renderVisibilityBadge(space)}
                   </div>
                   <div className="p-4 flex-1 flex flex-col">

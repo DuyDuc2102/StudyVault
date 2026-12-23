@@ -16,7 +16,7 @@ export function createSeedVault(): VaultStore {
         description:
           'Ngân hàng câu hỏi ôn tập môn **Triết học Mác – Lênin** (Giữa kỳ 1) gồm **3 phần · 1.149 câu hỏi trắc nghiệm**.\n\n- **Phần 1**: 308 câu\n- **Phần 2**: 641 câu\n- **S200**: 200 câu\n\nHỗ trợ **Luyện tập**, **Thi thử**, lọc **khoảng câu**, **Kho đáp án**, tìm không dấu và giữ nguyên thứ tự cho **48 câu** có `lockOptions`.',
         color: 'indigo',
-        icon: '🏛️',
+        icon: './triet-logo.jpg',
         visibility: 'public',
         listed: true,
         status: 'published',

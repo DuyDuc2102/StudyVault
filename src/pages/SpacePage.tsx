@@ -14,6 +14,7 @@ import {
   Sparkles,
 } from 'lucide-react';
 import { Markdown } from '../components/Markdown';
+import { SpaceIcon } from '../components/SpaceIcon';
 import { Badge, EmptyState } from '../components/ui/Badge';
 import { Button } from '../components/ui/Button';
 import { useNotify } from '../components/ui/Toast';
@@ -91,8 +92,8 @@ export const SpacePage: React.FC = () => {
     return (
       <div className="max-w-md mx-auto py-12">
         <div className={`p-6 bg-surface border border-border rounded-lg text-center ${shake ? 'sv-shake' : ''}`}>
-          <div className={`w-14 h-14 mx-auto rounded-lg ${palette.softBg} flex items-center justify-center text-3xl mb-3`}>
-            {space.icon || '🔒'}
+          <div className={`w-14 h-14 mx-auto rounded-lg ${palette.softBg} flex items-center justify-center text-3xl mb-3 overflow-hidden`}>
+            <SpaceIcon icon={space.icon} alt={space.title} fallback="🔒" imgClassName="w-full h-full object-cover" />
           </div>
           <h1 className="text-xl font-semibold text-text">{space.title}</h1>
           <p className="text-sm text-muted mt-1">Không gian này được bảo vệ bằng mật khẩu nội bộ.</p>
@@ -142,8 +143,8 @@ export const SpacePage: React.FC = () => {
         </Link>
         <div className="flex flex-col sm:flex-row sm:items-center justify-between gap-4">
           <div className="flex items-center gap-3">
-            <span className={`w-12 h-12 rounded-lg ${palette.softBg} flex items-center justify-center text-2xl shrink-0`}>
-              {space.icon || '📚'}
+            <span className={`w-12 h-12 rounded-lg ${palette.softBg} flex items-center justify-center text-2xl shrink-0 overflow-hidden`}>
+              <SpaceIcon icon={space.icon} alt={space.title} fallback="📚" imgClassName="w-full h-full object-cover" />
             </span>
             <div>
               <div className="flex items-center gap-2 flex-wrap">

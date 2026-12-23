@@ -32,12 +32,15 @@ function loadVault(): VaultStore {
       const hadDemoItem = parsed.items.some((i) => DEMO_ITEM_IDS.has(i.id));
       const hasTrietSpace = parsed.spaces.some((s) => s.id === 'space_triet_gk1');
       const hasTrietItem = parsed.items.some((i) => i.id === 'item_triet_ngan_hang');
+      const needsTrietLogo = parsed.spaces.some((s) => s.id === 'space_triet_gk1' && s.icon === '🏛️');
 
-      if (!hadDemoSpace && !hadDemoItem) {
+      if (!hadDemoSpace && !hadDemoItem && !needsTrietLogo) {
         return parsed;
       }
 
-      const spaces = parsed.spaces.filter((s) => s.id !== DEMO_SPACE_ID);
+      const spaces = parsed.spaces
+        .filter((s) => s.id !== DEMO_SPACE_ID)
+        .map((s) => (s.id === 'space_triet_gk1' && s.icon === '🏛️' ? { ...s, icon: './triet-logo.jpg' } : s));
       const items = parsed.items.filter((i) => i.spaceId !== DEMO_SPACE_ID && !DEMO_ITEM_IDS.has(i.id));
 
       if (!hasTrietSpace) {

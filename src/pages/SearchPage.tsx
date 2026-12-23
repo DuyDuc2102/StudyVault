@@ -1,6 +1,7 @@
 import React, { useMemo, useState } from 'react';
 import { Link } from 'react-router';
 import { Search } from 'lucide-react';
+import { SpaceIcon } from '../components/SpaceIcon';
 import { Badge, EmptyState } from '../components/ui/Badge';
 import { normalizeText } from '../lib/text';
 import { useVaultStore } from '../store/useVaultStore';
@@ -68,8 +69,14 @@ export const SearchPage: React.FC = () => {
               <div className="bg-surface border border-border rounded-lg divide-y divide-border">
                 {results.spaces.map((s) => (
                   <Link key={s.id} to={`/s/${s.slug}`} className="block px-4 py-3 hover:bg-surface-2/60">
-                    <div className="text-sm font-medium text-text">
-                      {s.icon} {s.title}
+                    <div className="flex items-center gap-2.5 text-sm font-medium text-text">
+                      <SpaceIcon
+                        icon={s.icon}
+                        alt={s.title}
+                        className="text-base"
+                        imgClassName="w-6 h-6 rounded object-cover shrink-0"
+                      />
+                      <span>{s.title}</span>
                     </div>
                   </Link>
                 ))}

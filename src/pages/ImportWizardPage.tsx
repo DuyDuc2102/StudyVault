@@ -14,6 +14,7 @@ import {
 } from 'lucide-react';
 import { getTemplateById, PROMPT_TEMPLATES, type PromptTemplate } from '../ai/templates';
 import { Markdown } from '../components/Markdown';
+import { isImageIcon } from '../components/SpaceIcon';
 import { Badge } from '../components/ui/Badge';
 import { Button } from '../components/ui/Button';
 import { useNotify } from '../components/ui/Toast';
@@ -555,7 +556,7 @@ export const ImportWizardPage: React.FC = () => {
             >
               {vault.spaces.map((s) => (
                 <option key={s.id} value={s.id}>
-                  {s.icon} {s.title}
+                  {isImageIcon(s.icon) ? s.title : `${s.icon} ${s.title}`}
                 </option>
               ))}
             </select>

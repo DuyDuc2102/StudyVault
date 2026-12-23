@@ -11,6 +11,7 @@ import {
   Plus,
   Trash2,
 } from 'lucide-react';
+import { SpaceIcon } from '../components/SpaceIcon';
 import { Badge, EmptyState } from '../components/ui/Badge';
 import { Button } from '../components/ui/Button';
 import { ConfirmDialog } from '../components/ui/ConfirmDialog';
@@ -206,7 +207,9 @@ export const ManagePage: React.FC = () => {
                     active ? 'bg-accent-soft text-accent-text' : 'hover:bg-surface-2/60 text-text'
                   }`}
                 >
-                  <span className="text-lg">{sp.icon}</span>
+                  <span className="w-7 h-7 flex items-center justify-center shrink-0 text-lg overflow-hidden rounded-md">
+                    <SpaceIcon icon={sp.icon} alt={sp.title} imgClassName="w-full h-full object-cover" />
+                  </span>
                   <div className="min-w-0 flex-1">
                     <div className="text-sm font-medium truncate">{sp.title}</div>
                     <div className="text-[11px] text-muted">{sp.visibility}</div>
@@ -225,8 +228,8 @@ export const ManagePage: React.FC = () => {
             <div className="space-y-4">
               <div className="p-4 bg-surface border border-border rounded-lg flex flex-wrap items-center justify-between gap-3">
                 <div className="flex items-center gap-3 min-w-0">
-                  <span className={`w-10 h-10 rounded-md ${PALETTE[activeSpace.color].softBg} flex items-center justify-center text-xl`}>
-                    {activeSpace.icon}
+                  <span className={`w-10 h-10 rounded-md ${PALETTE[activeSpace.color].softBg} flex items-center justify-center text-xl overflow-hidden shrink-0`}>
+                    <SpaceIcon icon={activeSpace.icon} alt={activeSpace.title} imgClassName="w-full h-full object-cover" />
                   </span>
                   <div className="min-w-0">
                     <h2 className="font-semibold text-base text-text truncate">{activeSpace.title}</h2>
