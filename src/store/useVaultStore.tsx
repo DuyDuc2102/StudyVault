@@ -39,7 +39,7 @@ function loadVault(): VaultStore {
       const existingTrietItem = parsed.items.find((i) => i.id === 'item_triet_ngan_hang');
       const existingTrietCount =
         existingTrietItem?.quiz?.sections.reduce((acc, s) => acc + s.questions.length, 0) ?? 0;
-      const needsTrietDedup = existingTrietCount === 1149;
+      const needsTrietDedup = existingTrietCount === 1149 || existingTrietCount === 1030;
 
       if (!hadDemoSpace && !hadDemoItem && !needsTrietLogo && !needsTrietRename && !needsTrietDedup) {
         return parsed;

@@ -25812,6 +25812,2518 @@
         ],
         "answer": "c",
         "lockOptions": true
+      },
+      {
+        "id": "s200_196",
+        "n": 196,
+        "type": "single",
+        "stem": "Thuật ngữ triết học “Philosophia – yêu mến sự thông thái” xuất hiện đầu tiên ở quốc gia nào?",
+        "options": [
+          {
+            "id": "a",
+            "md": "Hy Lạp."
+          },
+          {
+            "id": "b",
+            "md": "La Mã."
+          },
+          {
+            "id": "c",
+            "md": "Ai Cập cổ đại."
+          },
+          {
+            "id": "d",
+            "md": "Ấn Độ cổ đại."
+          }
+        ],
+        "answer": "a"
+      },
+      {
+        "id": "s200_197",
+        "n": 197,
+        "type": "single",
+        "stem": "Trong thế giới quan tôn giáo, yếu tố nào đóng vai trò chủ yếu?",
+        "options": [
+          {
+            "id": "a",
+            "md": "Niềm tin."
+          },
+          {
+            "id": "b",
+            "md": "Tri thức."
+          },
+          {
+            "id": "c",
+            "md": "Tình cảm."
+          },
+          {
+            "id": "d",
+            "md": "Lễ giáo."
+          }
+        ],
+        "answer": "a"
+      },
+      {
+        "id": "s200_198",
+        "n": 198,
+        "type": "single",
+        "stem": "Quan điểm duy vật về mặt thứ nhất trong vấn đề cơ bản của mọi triết học là",
+        "options": [
+          {
+            "id": "a",
+            "md": "Vật chất có trước, ý thức có sau, vật chất quyết định ý thức."
+          },
+          {
+            "id": "b",
+            "md": "Vật chất và ý thức cùng xuất hiện đồng thời và có tác động qua lại ngang nhau."
+          },
+          {
+            "id": "c",
+            "md": "Ý thức có trước, sinh ra và quyết định vật chất."
+          },
+          {
+            "id": "d",
+            "md": "Không thể xác định giữa vật chất và ý thức cái nào có trước, cái nào có sau, cái nào quyết định cái nào."
+          }
+        ],
+        "answer": "a"
+      },
+      {
+        "id": "s200_199",
+        "n": 199,
+        "type": "single",
+        "stem": "Nguồn gốc ra đời của chủ nghĩa duy vật là",
+        "options": [
+          {
+            "id": "a",
+            "md": "Từ thực tiễn và sự phát triển của khoa học."
+          },
+          {
+            "id": "b",
+            "md": "Từ khi V. I. Lênin đưa ra định nghĩa vật chất."
+          },
+          {
+            "id": "c",
+            "md": "Từ khi con người phát hiện ra cấu tạo của nguyên tử."
+          },
+          {
+            "id": "d",
+            "md": "Từ thực tiễn và sự phát triển của tôn giáo trong lịch sử xã hội loài người."
+          }
+        ],
+        "answer": "a"
+      },
+      {
+        "id": "s200_200",
+        "n": 200,
+        "type": "single",
+        "stem": "Nguồn gốc ra đời của chủ nghĩa duy tâm là",
+        "options": [
+          {
+            "id": "a",
+            "md": "Sự tuyệt đối hóa vai trò của ý thức."
+          },
+          {
+            "id": "b",
+            "md": "Xem xét phiến diện, tuyệt đối hóa, thần thánh hóa một mặt, một đặc tính nào đó của quá trình nhận thức."
+          },
+          {
+            "id": "c",
+            "md": "Tuyệt đối hóa vai trò của lao động trí óc và của giai cấp thống trị."
+          },
+          {
+            "id": "d",
+            "md": "Bao gồm tất cả đáp án."
+          }
+        ],
+        "answer": "d",
+        "lockOptions": true
+      },
+      {
+        "id": "s200_201",
+        "n": 201,
+        "type": "single",
+        "stem": "\"Tư duy lý luận của mỗi thời đại và ngay trong thời đại chúng ta đều là sản phẩm lịch sử của các thời đại khác nhau và được tiếp thu dưới những hình thức khác nhau\". Hãy xác định phán đoán trên thể hiện phương pháp tư duy nào?",
+        "options": [
+          {
+            "id": "a",
+            "md": "Phương pháp tư duy biện chứng."
+          },
+          {
+            "id": "b",
+            "md": "Phương pháp tư duy siêu hình."
+          },
+          {
+            "id": "c",
+            "md": "Phương pháp tư duy trừu tượng hóa."
+          },
+          {
+            "id": "d",
+            "md": "Phương pháp tư duy logic - lịch sử."
+          }
+        ],
+        "answer": "d"
+      },
+      {
+        "id": "s200_202",
+        "n": 202,
+        "type": "single",
+        "stem": "Nhà triết học nào quan niệm \"mọi vật đều tồn tại và đồng thời lại không tồn tại, vì mọi vật đang trôi\"?",
+        "options": [
+          {
+            "id": "a",
+            "md": "Heraclitus."
+          },
+          {
+            "id": "b",
+            "md": "Socrate."
+          },
+          {
+            "id": "c",
+            "md": "Plato."
+          },
+          {
+            "id": "d",
+            "md": "Pitago."
+          }
+        ],
+        "answer": "a"
+      },
+      {
+        "id": "s200_203",
+        "n": 203,
+        "type": "single",
+        "stem": "Nguyên nhân chính dẫn đến những hạn chế của phép biện chứng thời cổ đại là",
+        "options": [
+          {
+            "id": "a",
+            "md": "Trình độ nhận thức của con người và khoa học tự nhiên chưa phát triển."
+          },
+          {
+            "id": "b",
+            "md": "Nhận thức đối tượng ở trạng thái cô lập, tĩnh tại, tách rời với đối tượng khác."
+          },
+          {
+            "id": "c",
+            "md": "Xem sự vận động mang tính chất thần bí."
+          },
+          {
+            "id": "d",
+            "md": "Xem sự vận động là sự mô tả của con người."
+          }
+        ],
+        "answer": "a"
+      },
+      {
+        "id": "s200_204",
+        "n": 204,
+        "type": "single",
+        "stem": "Theo triết học Mác - Lênin, sai lầm cơ bản của phép biện chứng trong triết học cổ điển Đức là gì?",
+        "options": [
+          {
+            "id": "a",
+            "md": "Xem sự vận động của thế giới là kết quả của sự vận động tinh thần."
+          },
+          {
+            "id": "b",
+            "md": "Xem xét biện chứng chỉ là nghệ thuật tranh luận, biện luận và chứng minh."
+          },
+          {
+            "id": "c",
+            "md": "Do ảnh hưởng của thế giới quan tôn giáo."
+          },
+          {
+            "id": "d",
+            "md": "Quan niệm thượng đế là người điều khiển mọi quá trình vận động và phát triển của thế giới."
+          }
+        ],
+        "answer": "a"
+      },
+      {
+        "id": "s200_205",
+        "n": 205,
+        "type": "single",
+        "stem": "Trong những năm 30 - 40 của thế kỷ XIX, địa vị chính trị của giai cấp công nhân đã trở thành",
+        "options": [
+          {
+            "id": "a",
+            "md": "Lực lượng chính trị độc lập trong xã hội tư bản."
+          },
+          {
+            "id": "b",
+            "md": "Lực lượng chủ yếu giữ tư liệu sản xuất của xã hội."
+          },
+          {
+            "id": "c",
+            "md": "Một giai cấp bình đẳng với giai cấp tư bản."
+          },
+          {
+            "id": "d",
+            "md": "Lực lượng sản xuất trong xã hội cũ."
+          }
+        ],
+        "answer": "a"
+      },
+      {
+        "id": "s200_206",
+        "n": 206,
+        "type": "single",
+        "stem": "Nhân tố chính trị - xã hội quan trọng trong sự ra đời của triết học Mác là",
+        "options": [
+          {
+            "id": "a",
+            "md": "Thực tiễn cách mạng của giai cấp vô sản."
+          },
+          {
+            "id": "b",
+            "md": "Cuộc cách mạng khoa học lần thứ nhất."
+          },
+          {
+            "id": "c",
+            "md": "Sự ra đời của một số ngành khoa học xã hội."
+          },
+          {
+            "id": "d",
+            "md": "Phong trào đấu tranh giành độc lập của các nước thuộc địa."
+          }
+        ],
+        "answer": "a"
+      },
+      {
+        "id": "s200_207",
+        "n": 207,
+        "type": "single",
+        "stem": "C.Mác và Ph.Ăngghen đã kế thừa nội dung cơ bản gì trong triết học của Hegel?",
+        "options": [
+          {
+            "id": "a",
+            "md": "Phép biện chứng."
+          },
+          {
+            "id": "b",
+            "md": "Chủ nghĩa duy tâm chủ quan."
+          },
+          {
+            "id": "c",
+            "md": "Phép siêu hình."
+          },
+          {
+            "id": "d",
+            "md": "Chủ nghĩa duy vật cổ đại."
+          }
+        ],
+        "answer": "a"
+      },
+      {
+        "id": "s200_208",
+        "n": 208,
+        "type": "single",
+        "stem": "C.Mác và Ph.Ăngghen đã phê phán nội dung cơ bản gì trong triết học của Hegel?",
+        "options": [
+          {
+            "id": "a",
+            "md": "Thế giới quan duy tâm."
+          },
+          {
+            "id": "b",
+            "md": "Phép biện chứng."
+          },
+          {
+            "id": "c",
+            "md": "Thế giới quan duy vật."
+          },
+          {
+            "id": "d",
+            "md": "Phép siêu hình."
+          }
+        ],
+        "answer": "a"
+      },
+      {
+        "id": "s200_209",
+        "n": 209,
+        "type": "single",
+        "stem": "C.Mác và Ph.Ăngghen đã kế thừa nội dung cơ bản gì trong triết học của Feuerbach?",
+        "options": [
+          {
+            "id": "a",
+            "md": "Thế giới quan duy vật."
+          },
+          {
+            "id": "b",
+            "md": "Thế giới quan duy tâm."
+          },
+          {
+            "id": "c",
+            "md": "Phép biện chứng."
+          },
+          {
+            "id": "d",
+            "md": "Phép siêu hình."
+          }
+        ],
+        "answer": "a"
+      },
+      {
+        "id": "s200_210",
+        "n": 210,
+        "type": "single",
+        "stem": "Ý nghĩa của Định luật bảo toàn và chuyển hóa năng lượng; Học thuyết tế bào và Thuyết tiến hóa của Đácuyn đối với lý luận của chủ nghĩa Mác – Lênin là",
+        "options": [
+          {
+            "id": "a",
+            "md": "Vạch ra tính thống nhất vật chất của thế giới, tính biện chứng của sự vận động và phát triển của nó."
+          },
+          {
+            "id": "b",
+            "md": "Chống lại thuyết sáng thế của Thiên Chúa giáo."
+          },
+          {
+            "id": "c",
+            "md": "Vạch ra tính thống nhất vật chất của thế giới nhưng không chỉ ra tính biện chứng của sự vận động và phát triển của nó."
+          },
+          {
+            "id": "d",
+            "md": "Chống lại thuyết Hoài nghi luận."
+          }
+        ],
+        "answer": "a"
+      },
+      {
+        "id": "s200_211",
+        "n": 211,
+        "type": "single",
+        "stem": "Thời kỳ nào C.Mác và Ph.Ăngghen đề xuất những nguyên lý triết học duy vật biện chứng và duy vật lịch sử?",
+        "options": [
+          {
+            "id": "a",
+            "md": "Thời kỳ 1844 – 1847."
+          },
+          {
+            "id": "b",
+            "md": "Thời kỳ 1848 – 1895."
+          },
+          {
+            "id": "c",
+            "md": "Thời kỳ 1841 – 1844."
+          },
+          {
+            "id": "d",
+            "md": "Thời kỳ 1820 – 1890."
+          }
+        ],
+        "answer": "a"
+      },
+      {
+        "id": "s200_212",
+        "n": 212,
+        "type": "single",
+        "stem": "Phạm trù “Lao động tự tha hóa” được C.Mác đề cập lần đầu tiên trong tác phẩm nào?",
+        "options": [
+          {
+            "id": "a",
+            "md": "Bản thảo kinh tế - triết học năm 1844."
+          },
+          {
+            "id": "b",
+            "md": "Bộ Tư bản."
+          },
+          {
+            "id": "c",
+            "md": "Gia đình thần thánh."
+          },
+          {
+            "id": "d",
+            "md": "Phác thảo góp phần phê phán kinh tế chính trị học."
+          }
+        ],
+        "answer": "a"
+      },
+      {
+        "id": "s200_213",
+        "n": 213,
+        "type": "single",
+        "stem": "Tại sao nói Hệ tư tưởng Đức (1845 – 1846) là tác phẩm đầu tiên chứa đựng hoàn chỉnh những quan điểm triết học của C.Mác và Ph.Ăngghen?",
+        "options": [
+          {
+            "id": "a",
+            "md": "Đã bao hàm những quan điểm duy vật biện chứng để giải thích về tự nhiên, xã hội và hoạt động nhận thức."
+          },
+          {
+            "id": "b",
+            "md": "Đã có những giải thích về phong trào công nhân quốc tế và sự phát triển nhanh chóng của chúng."
+          },
+          {
+            "id": "c",
+            "md": "Đã bắt đầu có sự tìm hiểu với toàn bộ triết học cổ điển Đức."
+          },
+          {
+            "id": "d",
+            "md": "Đã bắt đầu có sự phê phán đối với Hegel và Feuerbach."
+          }
+        ],
+        "answer": "a"
+      },
+      {
+        "id": "s200_214",
+        "n": 214,
+        "type": "single",
+        "stem": "Thực chất cuộc cách mạng do C.Mác và Ph.Ăngghen thực hiện trong triết học là gì?",
+        "options": [
+          {
+            "id": "a",
+            "md": "Giải thích hiện thực về mặt triết học với cuộc đấu tranh cải tạo hiện thực bởi thực tiễn cách mạng."
+          },
+          {
+            "id": "b",
+            "md": "Thống nhất quan niệm duy vật về tự nhiên với quan niệm duy vật về đời sống xã hội."
+          },
+          {
+            "id": "c",
+            "md": "Thống nhất giữa chủ nghĩa duy vật với phép biện chứng."
+          },
+          {
+            "id": "d",
+            "md": "Tất cả các đáp án đều đúng."
+          }
+        ],
+        "answer": "d",
+        "lockOptions": true
+      },
+      {
+        "id": "s200_215",
+        "n": 215,
+        "type": "single",
+        "stem": "Tác phẩm nào của V.I.Lênin đưa ra chủ trương phát triển kinh tế trong thời kỳ quá độ tiến lên xây dựng chủ nghĩa xã hội ở Nga?",
+        "options": [
+          {
+            "id": "a",
+            "md": "Chính sách kinh tế mới."
+          },
+          {
+            "id": "b",
+            "md": "Sáng kiến vĩ đại."
+          },
+          {
+            "id": "c",
+            "md": "Những nhiệm vụ trước mắt của chính quyền Xô-viết."
+          },
+          {
+            "id": "d",
+            "md": "Chủ nghĩa đế quốc, giai đoạn tột cùng của chủ nghĩa tư bản."
+          }
+        ],
+        "answer": "a"
+      },
+      {
+        "id": "s200_216",
+        "n": 216,
+        "type": "single",
+        "stem": "Triết học Mác – Lênin là gì?",
+        "options": [
+          {
+            "id": "a",
+            "md": "Là hệ thống quan điểm duy vật về tự nhiên, xã hội; trở thành thế giới quan và phương pháp luận khoa học, cách mạng của các giai cấp công nhân."
+          },
+          {
+            "id": "b",
+            "md": "Là hệ thống quan điểm về tự nhiên, xã hội và tư duy; trở thành thế giới quan và phương pháp luận khoa học, cách mạng của các giai cấp trong xã hội."
+          },
+          {
+            "id": "c",
+            "md": "Là hệ thống quan điểm duy vật biện chứng về tự nhiên, xã hội và tư duy; trở thành thế giới quan phương pháp luận khoa học, cách mạng của giai cấp công nhân và nhân dân lao động trong nhận thức và cải tạo thế giới."
+          },
+          {
+            "id": "d",
+            "md": "Là hệ thống quan điểm duy vật về tự nhiên, xã hội; trở thành thế giới quan và phương pháp luận khoa học, cách mạng của giai cấp công nhân và nhân dân lao động trong nhận thức và cải tạo thế giới."
+          }
+        ],
+        "answer": "c"
+      },
+      {
+        "id": "s200_217",
+        "n": 217,
+        "type": "single",
+        "stem": "Vai trò đặc biệt quan trọng của thế giới quan duy vật biện chứng là định hướng",
+        "options": [
+          {
+            "id": "a",
+            "md": "Con người nhận thức đúng thế giới hiện thực."
+          },
+          {
+            "id": "b",
+            "md": "Con người hành động cải tạo thế giới."
+          },
+          {
+            "id": "c",
+            "md": "Con người tác động thế giới thông qua hoạt động thực tiễn."
+          },
+          {
+            "id": "d",
+            "md": "Con người thay đổi thế giới."
+          }
+        ],
+        "answer": "b"
+      },
+      {
+        "id": "s200_218",
+        "n": 218,
+        "type": "single",
+        "stem": "Tiền đề để xác lập nhân sinh quan tích cực là",
+        "options": [
+          {
+            "id": "a",
+            "md": "Thế giới quan duy tâm."
+          },
+          {
+            "id": "b",
+            "md": "Phương pháp siêu hình."
+          },
+          {
+            "id": "c",
+            "md": "Phương pháp biện chứng."
+          },
+          {
+            "id": "d",
+            "md": "Thế giới quan duy vật biện chứng."
+          }
+        ],
+        "answer": "d"
+      },
+      {
+        "id": "s200_219",
+        "n": 219,
+        "type": "single",
+        "stem": "Vai trò của phương pháp luận duy vật biện chứng là gì?",
+        "options": [
+          {
+            "id": "a",
+            "md": "Phương pháp chung nhất của tư duy."
+          },
+          {
+            "id": "b",
+            "md": "Phương pháp chung của toàn bộ nhận thức khoa học."
+          },
+          {
+            "id": "c",
+            "md": "Phương pháp thực hành của nhận thức."
+          },
+          {
+            "id": "d",
+            "md": "Phương pháp toàn bộ của xã hội."
+          }
+        ],
+        "answer": "a"
+      },
+      {
+        "id": "s200_220",
+        "n": 220,
+        "type": "single",
+        "stem": "Hạn chế của các quan niệm về phạm trù vật chất ở thời cổ đại là",
+        "options": [
+          {
+            "id": "a",
+            "md": "Có tính chất duy tâm chủ quan."
+          },
+          {
+            "id": "b",
+            "md": "Có tính duy tâm khách quan."
+          },
+          {
+            "id": "c",
+            "md": "Có tính trực quan, ngây thơ, chất phác."
+          },
+          {
+            "id": "d",
+            "md": "Có tính khoa học."
+          }
+        ],
+        "answer": "c"
+      },
+      {
+        "id": "s200_221",
+        "n": 221,
+        "type": "single",
+        "stem": "Theo quan điểm của Triết học Mác – Lênin, phương thức tồn tại của vật chất là",
+        "options": [
+          {
+            "id": "a",
+            "md": "Ý thức."
+          },
+          {
+            "id": "b",
+            "md": "Vận động, không gian, thời gian."
+          },
+          {
+            "id": "c",
+            "md": "Không gian."
+          },
+          {
+            "id": "d",
+            "md": "Thời gian."
+          }
+        ],
+        "answer": "b"
+      },
+      {
+        "id": "s200_222",
+        "n": 222,
+        "type": "single",
+        "stem": "Trường phái triết học nào quan niệm nguồn gốc của ý thức là “óc tiết ra ý thức như gan tiết ra mật”?",
+        "options": [
+          {
+            "id": "a",
+            "md": "Chủ nghĩa duy tâm khách quan."
+          },
+          {
+            "id": "b",
+            "md": "Chủ nghĩa duy tâm chủ quan."
+          },
+          {
+            "id": "c",
+            "md": "Chủ nghĩa duy vật siêu hình thế kỷ XV – XVIII."
+          },
+          {
+            "id": "d",
+            "md": "Chủ nghĩa duy vật tầm thường thế kỷ XVIII."
+          }
+        ],
+        "answer": "d"
+      },
+      {
+        "id": "s200_223",
+        "n": 223,
+        "type": "single",
+        "stem": "Theo chủ nghĩa duy vật biện chứng, điều kiện cần và đủ cho sự ra đời của ý thức là",
+        "options": [
+          {
+            "id": "a",
+            "md": "Lao động và ngôn ngữ."
+          },
+          {
+            "id": "b",
+            "md": "Nguồn gốc tự nhiên và xã hội."
+          },
+          {
+            "id": "c",
+            "md": "Bộ não con người và thế giới bên ngoài tác động vào bộ não."
+          },
+          {
+            "id": "d",
+            "md": "Hoạt động thực tiễn của con người."
+          }
+        ],
+        "answer": "b"
+      },
+      {
+        "id": "s200_224",
+        "n": 224,
+        "type": "single",
+        "stem": "Vai trò của lao động và ngôn ngữ đối với sự hình thành và phát triển của ý thức là gì?",
+        "options": [
+          {
+            "id": "a",
+            "md": "Làm chuyển biến bộ máy phát âm, trung tâm ngôn ngữ trong bộ óc con người được hình thành và phát triển."
+          },
+          {
+            "id": "b",
+            "md": "Làm chuyển biến dần bộ óc của loài vượn người thành bộ óc con người và tâm lý động vật thành ý thức con người."
+          },
+          {
+            "id": "c",
+            "md": "Là nhu cầu giao tiếp, trao đổi thông tin giữa các thành viên trong xã hội."
+          },
+          {
+            "id": "d",
+            "md": "Là khả năng con người sản xuất ra của cải vật chất và tinh thần."
+          }
+        ],
+        "answer": "b"
+      },
+      {
+        "id": "s200_225",
+        "n": 225,
+        "type": "single",
+        "stem": "Sự phản ánh gì có tính chủ động lựa chọn thông tin, xử lý thông tin để tạo ra những thông tin mới, phát hiện ý nghĩa của thông tin?",
+        "options": [
+          {
+            "id": "a",
+            "md": "Khoa học."
+          },
+          {
+            "id": "b",
+            "md": "Ý chí."
+          },
+          {
+            "id": "c",
+            "md": "Tri thức."
+          },
+          {
+            "id": "d",
+            "md": "Ý thức."
+          }
+        ],
+        "answer": "d"
+      },
+      {
+        "id": "s200_226",
+        "n": 226,
+        "type": "single",
+        "stem": "Điểm khác biệt giữa hình thức phản ánh ý thức và các hình thức phản ánh khác của thế giới vật chất là",
+        "options": [
+          {
+            "id": "a",
+            "md": "Phản ánh có sự tích cực, sáng tạo."
+          },
+          {
+            "id": "b",
+            "md": "Phản ánh mang tính thụ động."
+          },
+          {
+            "id": "c",
+            "md": "Phản ánh có tính hợp lý."
+          },
+          {
+            "id": "d",
+            "md": "Phản ánh có tính định hướng, lựa chọn."
+          }
+        ],
+        "answer": "a"
+      },
+      {
+        "id": "s200_227",
+        "n": 227,
+        "type": "single",
+        "stem": "Chọn quan điểm đúng theo Triết học Mác - Lênin?",
+        "options": [
+          {
+            "id": "a",
+            "md": "Tình cảm phản ánh quan hệ giữa người với người và quan hệ giữa người với thế giới khách quan."
+          },
+          {
+            "id": "b",
+            "md": "Tình cảm là yếu tố quyết định trong kết cấu của ý thức."
+          },
+          {
+            "id": "c",
+            "md": "Tình cảm là sự cản trở không cho ý thức con người quyết đoán tiến."
+          },
+          {
+            "id": "d",
+            "md": "Tình cảm không có ý nghĩa đối với hoạt động khoa học."
+          }
+        ],
+        "answer": "a"
+      },
+      {
+        "id": "s200_228",
+        "n": 228,
+        "type": "single",
+        "stem": "Theo quan điểm của chủ nghĩa duy tâm, vai trò của vật chất đối với ý thức là gì?",
+        "options": [
+          {
+            "id": "a",
+            "md": "Ý thức là tồn tại duy nhất, tuyệt đối, là tính thứ nhất từ đó sinh ra tất cả."
+          },
+          {
+            "id": "b",
+            "md": "Khẳng định một chiều vai trò của vật chất sinh ra ý thức, quyết định ý thức, phủ nhận tính độc lập tương đối của ý thức."
+          },
+          {
+            "id": "c",
+            "md": "Ý thức có thể tác động trở lại vật chất thông qua hoạt động thực tiễn của con người."
+          },
+          {
+            "id": "d",
+            "md": "Vật chất quyết định ý thức, ý thức có tính độc lập tương đối và tác động trở lại vật chất."
+          }
+        ],
+        "answer": "a",
+        "lockOptions": true
+      },
+      {
+        "id": "s200_229",
+        "n": 229,
+        "type": "single",
+        "stem": "Đặc điểm của phép biện chứng duy vật là",
+        "options": [
+          {
+            "id": "a",
+            "md": "Sự thống nhất hữu cơ giữa thế giới quan duy vật và phương pháp luận biện chứng."
+          },
+          {
+            "id": "b",
+            "md": "Sự thống nhất giữa lý luận nhận thức và logic hình thức."
+          },
+          {
+            "id": "c",
+            "md": "Sự thống nhất, phủ định các nguyên lý, quy luật, phạm trù của phép biện chứng."
+          },
+          {
+            "id": "d",
+            "md": "Tất cả các đáp án đều đúng."
+          }
+        ],
+        "answer": "a",
+        "lockOptions": true
+      },
+      {
+        "id": "s200_230",
+        "n": 230,
+        "type": "single",
+        "stem": "Tính khoa học và cách mạng rõ nét nhất của phép biện chứng duy vật Mác - Lênin thể hiện như thế nào?",
+        "options": [
+          {
+            "id": "a",
+            "md": "Không dừng lại ở sự giải thích thế giới mà còn là công cụ để nhận thức và cải tạo thế giới."
+          },
+          {
+            "id": "b",
+            "md": "Chứng minh được nguồn gốc và động lực của mọi sự phát triển của xã hội."
+          },
+          {
+            "id": "c",
+            "md": "Là công cụ khoa học nhất để nhận thức thế giới."
+          },
+          {
+            "id": "d",
+            "md": "Xác định triết học là khoa học của mọi khoa học."
+          }
+        ],
+        "answer": "a"
+      },
+      {
+        "id": "s200_231",
+        "n": 231,
+        "type": "single",
+        "stem": "Theo Triết học Mác - Lênin, khái niệm nào chỉ trạng thái một đối tượng không (hoặc ít) bị ảnh hưởng, không làm thay đổi đối tượng khác?",
+        "options": [
+          {
+            "id": "a",
+            "md": "Cô lập."
+          },
+          {
+            "id": "b",
+            "md": "Liên hệ."
+          },
+          {
+            "id": "c",
+            "md": "Tác động."
+          },
+          {
+            "id": "d",
+            "md": "Mối liên hệ."
+          }
+        ],
+        "answer": "a"
+      },
+      {
+        "id": "s200_232",
+        "n": 232,
+        "type": "single",
+        "stem": "Quan điểm siêu hình về mối liên hệ giữa các sự vật, hiện tượng trong thế giới khách quan là",
+        "options": [
+          {
+            "id": "a",
+            "md": "Các sự vật, hiện tượng tồn tại tách rời nhau, cái này bên cạnh cái kia, hết cái này đến cái kia, giữa chúng không có mối quan hệ ràng buộc quy định và chuyển hóa lẫn nhau, hoặc nếu có thì chỉ có mối liên hệ có tính ngẫu nhiên, bên ngoài."
+          },
+          {
+            "id": "b",
+            "md": "Sự quy định, sự tác động và sự chuyển hóa lẫn nhau giữa các sự vật hiện tượng, hay giữa các mặt của một sự vật, một hiện tượng trong thế giới khách quan."
+          },
+          {
+            "id": "c",
+            "md": "Cơ sở của sự liên hệ, tác động qua lại giữa các sự vật hiện tượng là thượng đế."
+          },
+          {
+            "id": "d",
+            "md": "Các sự vật hiện tượng có mối liên hệ qua lại với nhau trong thế giới khách quan."
+          }
+        ],
+        "answer": "a"
+      },
+      {
+        "id": "s200_233",
+        "n": 233,
+        "type": "single",
+        "stem": "Chúng ta cần quán triệt nguyên tắc nào trong việc tìm hiểu nguyên lý về mối liên hệ phổ biến của Triết học Mác - Lênin?",
+        "options": [
+          {
+            "id": "a",
+            "md": "Nguyên tắc toàn diện."
+          },
+          {
+            "id": "b",
+            "md": "Nguyên tắc toàn diện và quan điểm thực tiễn."
+          },
+          {
+            "id": "c",
+            "md": "Nguyên tắc phát triển."
+          },
+          {
+            "id": "d",
+            "md": "Nguyên tắc lịch sử - cụ thể."
+          }
+        ],
+        "answer": "a"
+      },
+      {
+        "id": "s200_234",
+        "n": 234,
+        "type": "single",
+        "stem": "Phạm trù nào dùng để chỉ hình thức hoạt động trí óc phổ biến của con người, là những mô hình tư tưởng phản ánh những thuộc tính và mối liên hệ vốn có ở tất cả các đối tượng hiện thực?",
+        "options": [
+          {
+            "id": "a",
+            "md": "Phạm trù triết học."
+          },
+          {
+            "id": "b",
+            "md": "Phạm trù chính trị học."
+          },
+          {
+            "id": "c",
+            "md": "Phạm trù kinh tế chính trị học."
+          },
+          {
+            "id": "d",
+            "md": "Phạm trù chủ nghĩa xã hội khoa học."
+          }
+        ],
+        "answer": "a"
+      },
+      {
+        "id": "s200_235",
+        "n": 235,
+        "type": "single",
+        "stem": "Quan điểm của các nhà triết học duy thực về mối quan hệ giữa cái chung và cái riêng là",
+        "options": [
+          {
+            "id": "a",
+            "md": "Cái chung tồn tại độc lập không phụ thuộc vào cái riêng."
+          },
+          {
+            "id": "b",
+            "md": "Cái chung là bộ phận của cái riêng, phụ thuộc vào cái riêng để tồn tại."
+          },
+          {
+            "id": "c",
+            "md": "Cái chung không tồn tại, chỉ là tên gọi, xưng danh của các đối tượng riêng lẻ."
+          },
+          {
+            "id": "d",
+            "md": "Cái chung là cái toàn bộ, sâu sắc hơn cái riêng."
+          }
+        ],
+        "answer": "a"
+      },
+      {
+        "id": "s200_236",
+        "n": 236,
+        "type": "single",
+        "stem": "Theo quan điểm duy vật biện chứng, mối quan hệ giữa cái chung và cái riêng là",
+        "options": [
+          {
+            "id": "a",
+            "md": "Không có cái chung thuần túy, tồn tại ngoài cái riêng."
+          },
+          {
+            "id": "b",
+            "md": "Cái chung tồn tại khách quan, bên ngoài cái riêng."
+          },
+          {
+            "id": "c",
+            "md": "Cái riêng tồn tại khách quan không bao hàm cái chung."
+          },
+          {
+            "id": "d",
+            "md": "Cái chung tồn tại khách quan, bên ngoài cái riêng; có cái chung tồn tại bên ngoài cái riêng."
+          }
+        ],
+        "answer": "a"
+      },
+      {
+        "id": "s200_237",
+        "n": 237,
+        "type": "single",
+        "stem": "Theo quan điểm Triết học Mác – Lênin, luận điểm nào sau đây sai?",
+        "options": [
+          {
+            "id": "a",
+            "md": "Cái chung không phụ thuộc vào cái riêng và sinh ra cái riêng."
+          },
+          {
+            "id": "b",
+            "md": "Cái riêng là một sự vật, hiện tượng, quá trình nhất định."
+          },
+          {
+            "id": "c",
+            "md": "Cái đơn nhất chỉ một yếu tố (thuộc tính) chỉ có ở một sự vật, hiện tượng, quá trình, được lặp lại bất kỳ một sự vật (hiện tượng, quá trình)."
+          },
+          {
+            "id": "d",
+            "md": "Cái chung chỉ là một yếu tố (thuộc tính) không chỉ có ở một sự vật (hiện tượng, quá trình) mà còn được lặp lại trong nhiều sự vật (hiện tượng, quá trình) khác nhau."
+          }
+        ],
+        "answer": "a"
+      },
+      {
+        "id": "s200_238",
+        "n": 238,
+        "type": "single",
+        "stem": "Theo quan điểm duy vật biện chứng, nguyên nhân, nguyên cớ và điều kiện có quan hệ như thế nào?",
+        "options": [
+          {
+            "id": "a",
+            "md": "Khác nhau nhưng có mối liên hệ với nhau."
+          },
+          {
+            "id": "b",
+            "md": "Hoàn toàn giống nhau."
+          },
+          {
+            "id": "c",
+            "md": "Tồn tại độc lập với nhau."
+          },
+          {
+            "id": "d",
+            "md": "Nguyên nhân, nguyên cớ sinh ra điều kiện."
+          }
+        ],
+        "answer": "a"
+      },
+      {
+        "id": "s200_239",
+        "n": 239,
+        "type": "single",
+        "stem": "Theo phép biện chứng duy vật, phạm trù hình thức là",
+        "options": [
+          {
+            "id": "a",
+            "md": "Dùng để chỉ phương thức tồn tại và phát triển của sự vật, hiện tượng; hệ thống các mối quan hệ cấu thành nên nội dung sự vật, hiện tượng và là cái biểu hiện cả bên trong và bên ngoài của sự vật, hiện tượng."
+          },
+          {
+            "id": "b",
+            "md": "Dùng để chỉ bề ngoài của những sự vật hiện tượng như đường nét, màu sắc, kích thước."
+          },
+          {
+            "id": "c",
+            "md": "Dùng để chỉ tính quy định khách quan vốn có của sự vật, là sự thống nhất hữu cơ của các thuộc tính."
+          },
+          {
+            "id": "d",
+            "md": "Sự biến đổi các thuộc tính bên ngoài của sự vật, hiện tượng."
+          }
+        ],
+        "answer": "a"
+      },
+      {
+        "id": "s200_240",
+        "n": 240,
+        "type": "single",
+        "stem": "Theo phép biện chứng duy vật, phạm trù khả năng là",
+        "options": [
+          {
+            "id": "a",
+            "md": "Tổng thể các tiền đề của sự biến đổi, sự hình thành của hiện thực mới, là cái có thể có, nhưng ngay lúc này còn chưa có."
+          },
+          {
+            "id": "b",
+            "md": "Mọi tiền đề của sự biến đổi, sự hình thành của hiện thực mới của sự vật."
+          },
+          {
+            "id": "c",
+            "md": "Cái có thể có, nhưng ngay lúc này chưa có."
+          },
+          {
+            "id": "d",
+            "md": "Tất cả sự biến đổi, sự hình thành của hiện thực mới của sự vật."
+          }
+        ],
+        "answer": "a",
+        "lockOptions": true
+      },
+      {
+        "id": "s200_241",
+        "n": 241,
+        "type": "single",
+        "stem": "Theo phép biện chứng duy vật, hiểu một cách đơn giản phạm trù hiện thực là gì?",
+        "options": [
+          {
+            "id": "a",
+            "md": "Các hiện tượng thể hiện bản chất đó."
+          },
+          {
+            "id": "b",
+            "md": "Cái đang có, đang tồn tại, gồm tất cả các sự vật, hiện tượng tồn tại khách quan trong thực tế."
+          },
+          {
+            "id": "c",
+            "md": "Các hiện tượng chủ quan đang tồn tại trong ý thức, là sự thống nhất biện chứng của bản chất."
+          },
+          {
+            "id": "d",
+            "md": "Bao gồm tất cả các đáp án."
+          }
+        ],
+        "answer": "b",
+        "lockOptions": true
+      },
+      {
+        "id": "s200_242",
+        "n": 242,
+        "type": "single",
+        "stem": "Hoạt động nào của con người làm thay đổi hiện thực khách quan, thông qua thực hiện các khả năng nhất định bằng cách tạo ra những điều kiện tương ứng?",
+        "options": [
+          {
+            "id": "a",
+            "md": "Hoạt động thực tiễn."
+          },
+          {
+            "id": "b",
+            "md": "Hoạt động khoa học."
+          },
+          {
+            "id": "c",
+            "md": "Hoạt động vật chất."
+          },
+          {
+            "id": "d",
+            "md": "Hoạt động tinh thần."
+          }
+        ],
+        "answer": "a"
+      },
+      {
+        "id": "s200_243",
+        "n": 243,
+        "type": "single",
+        "stem": "Một trong những ý nghĩa phương pháp luận được rút ra từ việc nghiên cứu cặp phạm trù khả năng và hiện thực là gì?",
+        "options": [
+          {
+            "id": "a",
+            "md": "Trong hoạt động nhận thức và hoạt động thực tiễn phải lựa chọn khả năng trong số hiện có, trước hết phải chú ý đến khả năng gần, khả năng tất nhiên vì chúng dễ chuyển hoá thành hiện thực hơn."
+          },
+          {
+            "id": "b",
+            "md": "Trong hoạt động nhận thức và hoạt động thực tiễn chú ý tuyệt đối vai trò của nhân tố khách quan trong quá trình biến đổi khả năng thành hiện thực."
+          },
+          {
+            "id": "c",
+            "md": "Trong hoạt động nhận thức và hoạt động thực tiễn cần lựa chọn khả năng phù hợp của nhân tố khách quan trong quá trình biến đổi khả năng thành hiện thực."
+          },
+          {
+            "id": "d",
+            "md": "Trong hoạt động nhận thức và hoạt động thực tiễn cần xem xét các khả năng khác nhau trong quá trình biến đổi khả năng thành hiện thực."
+          }
+        ],
+        "answer": "a"
+      },
+      {
+        "id": "s200_244",
+        "n": 244,
+        "type": "single",
+        "stem": "Chọn đáp án đúng về “Chất” của sự vật.",
+        "options": [
+          {
+            "id": "a",
+            "md": "Mỗi sự vật có nhiều chất, thậm chí vô số chất."
+          },
+          {
+            "id": "b",
+            "md": "Mỗi sự vật chỉ có một chất."
+          },
+          {
+            "id": "c",
+            "md": "Mọi sự biến đổi về lượng đều dẫn đến những biến đổi về chất."
+          },
+          {
+            "id": "d",
+            "md": "Mọi sự thay đổi đều có thể được coi là bước nhảy về chất."
+          }
+        ],
+        "answer": "a"
+      },
+      {
+        "id": "s200_245",
+        "n": 245,
+        "type": "single",
+        "stem": "Dân gian có câu “Năng nhặt, chặt bị”, thể hiện quan niệm nào sau đây?",
+        "options": [
+          {
+            "id": "a",
+            "md": "Phải chú ý tới lượng để chuyển thành chất."
+          },
+          {
+            "id": "b",
+            "md": "Chỉ cần chú ý tới lượng."
+          },
+          {
+            "id": "c",
+            "md": "Phải chú ý tới chất."
+          },
+          {
+            "id": "d",
+            "md": "Chỉ cần chú ý tới độ."
+          }
+        ],
+        "answer": "a"
+      },
+      {
+        "id": "s200_246",
+        "n": 246,
+        "type": "single",
+        "stem": "Chọn đáp án sai. Ý nghĩa phương pháp luận được rút ra trong quy luật chuyển hóa từ những thay đổi về lượng dẫn đến những thay đổi về chất và ngược lại",
+        "options": [
+          {
+            "id": "a",
+            "md": "Không cần tích luỹ về lượng mà có thể thay đổi luôn chất của sự vật."
+          },
+          {
+            "id": "b",
+            "md": "Thay đổi chất của sự vật trên cơ sở tích luỹ về lượng."
+          },
+          {
+            "id": "c",
+            "md": "Phải kiên quyết thực hiện bước nhảy khi đã tới điểm nút."
+          },
+          {
+            "id": "d",
+            "md": "Phải chống tư tưởng rụt rè, bảo thủ."
+          }
+        ],
+        "answer": "a"
+      },
+      {
+        "id": "s200_247",
+        "n": 247,
+        "type": "single",
+        "stem": "Căn cứ để chỉ ra mâu thuẫn đối kháng và mâu thuẫn không đối kháng trong sự tồn tại và phát triển của sự vật, hiện tượng là",
+        "options": [
+          {
+            "id": "a",
+            "md": "Tính chất của lợi ích cơ bản là đối lập nhau trong mối quan hệ giữa các giai cấp ở một giai đoạn lịch sử nhất định trong xã hội."
+          },
+          {
+            "id": "b",
+            "md": "Vai trò của mâu thuẫn đối với sự tồn tại phát triển của sự vật, hiện tượng."
+          },
+          {
+            "id": "c",
+            "md": "Mối quan hệ của các mặt đối lập trong mỗi sự vật, hiện tượng."
+          },
+          {
+            "id": "d",
+            "md": "Toàn bộ sự tồn tại và phát triển của sự vật, hiện tượng."
+          }
+        ],
+        "answer": "a"
+      },
+      {
+        "id": "s200_248",
+        "n": 248,
+        "type": "single",
+        "stem": "Theo phép biện chứng duy vật, mối liên hệ giữa thống nhất và đấu tranh giữa các mặt đối lập là",
+        "options": [
+          {
+            "id": "a",
+            "md": "Sự thống nhất và đấu tranh giữa các mặt đối lập là nguyên nhân, động lực bên trong của sự vận động và phát triển, làm cho cái cũ mất đi và cái mới ra đời."
+          },
+          {
+            "id": "b",
+            "md": "Không có sự “đấu tranh của các mặt đối lập”."
+          },
+          {
+            "id": "c",
+            "md": "Không có “sự thống nhất của các mặt đối lập” thì vẫn có “sự đấu tranh của các mặt đối lập”."
+          },
+          {
+            "id": "d",
+            "md": "Sự đấu tranh của các mặt đối lập vừa tương đối, vừa tuyệt đối."
+          }
+        ],
+        "answer": "a"
+      },
+      {
+        "id": "s200_249",
+        "n": 249,
+        "type": "single",
+        "stem": "Một trong những ý nghĩa phương pháp luận của việc tìm hiểu quy luật thống nhất và đấu tranh giữa các mặt đối lập là",
+        "options": [
+          {
+            "id": "a",
+            "md": "Muốn phát hiện mâu thuẫn cần tìm ra thể thống nhất của các mặt đối lập trong sự vật, hiện tượng; từ đó tìm ra phương hướng, giải pháp đúng cho hoạt động nhận thức và thực tiễn."
+          },
+          {
+            "id": "b",
+            "md": "Muốn tìm ra phương hướng, giải pháp cho hoạt động thực tiễn, không thừa nhận tính khách quan của mâu thuẫn, phát hiện mâu thuẫn và cần tìm ra sự khác nhau trong sự vật, hiện tượng."
+          },
+          {
+            "id": "c",
+            "md": "Muốn tìm ra phương hướng, giải pháp cho hoạt động nhận thức, không thừa nhận tính khách quan của mâu thuẫn, cần tìm ra sự khác nhau trong sự vật, hiện tượng."
+          },
+          {
+            "id": "d",
+            "md": "Muốn tìm ra phương hướng, giải pháp cho hoạt động nhận thức, thừa nhận tính chủ quan của mâu thuẫn."
+          }
+        ],
+        "answer": "a"
+      },
+      {
+        "id": "s200_250",
+        "n": 250,
+        "type": "single",
+        "stem": "Quy luật nào chỉ ra khuynh hướng (đi lên), hình thức (xoáy ốc), kết quả (sự vật, hiện tượng mới ra đời từ sự vật, hiện tượng cũ) của sự phát triển của chúng thông qua sự thống nhất giữa tính thay đổi với tính kế thừa trong sự phát triển?",
+        "options": [
+          {
+            "id": "a",
+            "md": "Quy luật phủ định của phủ định."
+          },
+          {
+            "id": "b",
+            "md": "Quy luật về sự phù hợp của quan hệ sản xuất với tính chất và trình độ của lực lượng sản xuất."
+          },
+          {
+            "id": "c",
+            "md": "Quy luật chuyển hoá từ sự thay đổi về lượng dẫn đến sự thay đổi về chất và ngược lại."
+          },
+          {
+            "id": "d",
+            "md": "Quy luật thống nhất và đấu tranh của các mặt đối lập."
+          }
+        ],
+        "answer": "a"
+      },
+      {
+        "id": "s200_251",
+        "n": 251,
+        "type": "single",
+        "stem": "Theo phép biện chứng duy vật, đặc điểm cơ bản của phủ định biện chứng là gì?",
+        "options": [
+          {
+            "id": "a",
+            "md": "Sau một số (ít nhất là hai) lần phủ định, sự vật, hiện tượng phát triển có tính chu kỳ theo đường xoáy ốc, trong đó giai đoạn sau vẫn bảo tồn những gì tích cực đã được tạo ra ở giai đoạn trước."
+          },
+          {
+            "id": "b",
+            "md": "Sau nhiều lần phủ định, sự vật, hiện tượng phát triển có tính chu kỳ theo đường xoáy ốc mà thực chất của sự phát triển đó là sự biến đổi."
+          },
+          {
+            "id": "c",
+            "md": "Sau vô số lần phủ định sự vật, hiện tượng phát triển, biến đổi cao hơn giai đoạn trước."
+          },
+          {
+            "id": "d",
+            "md": "Sau quá trình phủ định, sự vật, hiện tượng phát triển qua nhiều giai đoạn, trong đó giai đoạn sau vẫn bảo tồn những yếu tố đã được tạo ra ở giai đoạn trước."
+          }
+        ],
+        "answer": "d"
+      },
+      {
+        "id": "s200_252",
+        "n": 252,
+        "type": "single",
+        "stem": "Số lượng các lần phủ định trong một chu kỳ phát triển của sự vật, hiện tượng là gì?",
+        "options": [
+          {
+            "id": "a",
+            "md": "Có thể nhiều hơn hai, tùy theo tính chất của quá trình phát triển cụ thể, nhưng ít nhất cũng phải qua hai lần mới dẫn đến sự ra đời của sự vật, hiện tượng mới."
+          },
+          {
+            "id": "b",
+            "md": "Ba lần phủ định dẫn đến sự ra đời của sự vật, hiện tượng mới."
+          },
+          {
+            "id": "c",
+            "md": "Không cần phủ định sự vật cũng phát triển và thay đổi cái mới."
+          },
+          {
+            "id": "d",
+            "md": "Một lần phủ định dẫn đến sự ra đời của sự vật, hiện tượng mới."
+          }
+        ],
+        "answer": "a"
+      },
+      {
+        "id": "s200_253",
+        "n": 253,
+        "type": "single",
+        "stem": "Quan niệm: “Con nhà tông chẳng giống lông cũng giống cánh”, thể hiện quan điểm nào sau đây?",
+        "options": [
+          {
+            "id": "a",
+            "md": "Biện chứng."
+          },
+          {
+            "id": "b",
+            "md": "Siêu hình."
+          },
+          {
+            "id": "c",
+            "md": "Thông thường."
+          },
+          {
+            "id": "d",
+            "md": "Giản đơn."
+          }
+        ],
+        "answer": "a"
+      },
+      {
+        "id": "s200_254",
+        "n": 254,
+        "type": "single",
+        "stem": "Quan niệm: “Giỏ nhà ai quai nhà nấy”, thể hiện quan điểm nào sau đây?",
+        "options": [
+          {
+            "id": "a",
+            "md": "Tính kế thừa."
+          },
+          {
+            "id": "b",
+            "md": "Tính khách quan."
+          },
+          {
+            "id": "c",
+            "md": "Tính đa dạng."
+          },
+          {
+            "id": "d",
+            "md": "Tính phổ biến."
+          }
+        ],
+        "answer": "c"
+      },
+      {
+        "id": "s200_255",
+        "n": 255,
+        "type": "single",
+        "stem": "Một trong những ý nghĩa phương pháp luận của việc tìm hiểu quy luật phủ định của phủ định là gì?",
+        "options": [
+          {
+            "id": "a",
+            "md": "Nhận thức đầy đủ hơn về sự vật, hiện tượng mới ra đời phù hợp với quy luật phát triển, biểu hiện giai đoạn cao về chất trong sự phát triển."
+          },
+          {
+            "id": "b",
+            "md": "Nhận thức về sự vật, hiện tượng mới ra đời phù hợp với quy luật phát triển, biểu hiện giai đoạn thấp về chất trong sự phát triển."
+          },
+          {
+            "id": "c",
+            "md": "Nhận thức đầy đủ hơn về sự vật, hiện tượng mới ra đời phù hợp với quy luật phát triển của nó."
+          },
+          {
+            "id": "d",
+            "md": "Nhận thức sự vật, hiện tượng phát triển qua nhiều giai đoạn, trong đó giai đoạn sau vẫn được bảo tồn."
+          }
+        ],
+        "answer": "a"
+      },
+      {
+        "id": "s200_256",
+        "n": 256,
+        "type": "single",
+        "stem": "Ý nghĩa phương pháp luận của việc tìm hiểu quy luật phủ định của phủ định là gì?",
+        "options": [
+          {
+            "id": "a",
+            "md": "Kế thừa có chọn lọc những yếu tố tích cực và hợp lý của sự vật, hiện tượng cũ làm cho nó phù hợp với xu thế vận động và phát triển của sự vật, hiện tượng mới."
+          },
+          {
+            "id": "b",
+            "md": "Sự vật, hiện tượng mới thắng sự vật, hiện tượng cũ, nhưng trong thời gian nào đó, sự vật, hiện tượng cũ còn mạnh hơn."
+          },
+          {
+            "id": "c",
+            "md": "Cần ủng hộ sự vật, hiện tượng mới, tạo điều kiện cho nó phát triển hợp quy luật."
+          },
+          {
+            "id": "d",
+            "md": "Bao gồm tất cả các đáp án."
+          }
+        ],
+        "answer": "d",
+        "lockOptions": true
+      },
+      {
+        "id": "s200_257",
+        "n": 257,
+        "type": "single",
+        "stem": "Chọn đáp án sai về nội dung của quy luật phủ định của phủ định?",
+        "options": [
+          {
+            "id": "a",
+            "md": "Phủ định biện chứng xóa bỏ hoàn toàn cái cũ."
+          },
+          {
+            "id": "b",
+            "md": "Phủ định biện chứng không đơn giản là xóa bỏ cái cũ."
+          },
+          {
+            "id": "c",
+            "md": "Phủ định biện chứng loại bỏ những yếu tố không thích hợp của cái cũ."
+          },
+          {
+            "id": "d",
+            "md": "Phủ định biện chứng giữ lại và cải tiến những yếu tố còn thích hợp của cái cũ."
+          }
+        ],
+        "answer": "a"
+      },
+      {
+        "id": "s200_258",
+        "n": 258,
+        "type": "single",
+        "stem": "Theo quan điểm của Platon, khả năng nhận thức là",
+        "options": [
+          {
+            "id": "a",
+            "md": "Khả năng của linh hồn vũ trụ."
+          },
+          {
+            "id": "b",
+            "md": "Khả năng của con người."
+          },
+          {
+            "id": "c",
+            "md": "Sự tổng hợp tri giác."
+          },
+          {
+            "id": "d",
+            "md": "Bản chất của con người."
+          }
+        ],
+        "answer": "a"
+      },
+      {
+        "id": "s200_259",
+        "n": 259,
+        "type": "single",
+        "stem": "Theo quan điểm của Hêghen, khả năng nhận thức là",
+        "options": [
+          {
+            "id": "a",
+            "md": "Khả năng của tinh thần thế giới."
+          },
+          {
+            "id": "b",
+            "md": "Khả năng của con người."
+          },
+          {
+            "id": "c",
+            "md": "Sự tổng hợp tri giác."
+          },
+          {
+            "id": "d",
+            "md": "Bản chất của con người."
+          }
+        ],
+        "answer": "a"
+      },
+      {
+        "id": "s200_260",
+        "n": 260,
+        "type": "single",
+        "stem": "Đâu là quan niệm sai về nhận thức dưới góc độ của Triết học Mác - Lênin?",
+        "options": [
+          {
+            "id": "a",
+            "md": "Nhận thức chỉ biết được hiện tượng bề ngoài chứ không thể nắm được bản chất bên trong của sự vật."
+          },
+          {
+            "id": "b",
+            "md": "Nhận thức là sự phản ánh hiện thực khách quan vào bộ óc con người một cách năng động, sáng tạo."
+          },
+          {
+            "id": "c",
+            "md": "Nhận thức là hình ảnh chủ quan của thế giới khách quan."
+          },
+          {
+            "id": "d",
+            "md": "Nhận thức là sự phản ánh hiện thực khách quan vào bộ óc con người thông qua thực tiễn."
+          }
+        ],
+        "answer": "a"
+      },
+      {
+        "id": "s200_261",
+        "n": 261,
+        "type": "single",
+        "stem": "Theo Triết học Mác - Lênin, khách thể nhận thức là",
+        "options": [
+          {
+            "id": "a",
+            "md": "Rộng hơn đối tượng nhận thức."
+          },
+          {
+            "id": "b",
+            "md": "Hẹp hơn đối tượng nhận thức."
+          },
+          {
+            "id": "c",
+            "md": "Có nội hàm bằng với đối tượng nhận thức."
+          },
+          {
+            "id": "d",
+            "md": "Bao gồm tất cả các đáp án."
+          }
+        ],
+        "answer": "a",
+        "lockOptions": true
+      },
+      {
+        "id": "s200_262",
+        "n": 262,
+        "type": "single",
+        "stem": "Đâu là quan niệm sai về thực tiễn dưới góc độ của Triết học Mác - Lênin?",
+        "options": [
+          {
+            "id": "a",
+            "md": "Thực tiễn là hoạt động vật chất và tinh thần của con người."
+          },
+          {
+            "id": "b",
+            "md": "Thực tiễn là nguồn gốc của nhận thức, vì thông qua hoạt động thực tiễn làm bộc lộ thuộc tính bản chất của đối tượng."
+          },
+          {
+            "id": "c",
+            "md": "Thực tiễn là động lực của nhận thức, vì nó đòi hỏi con người phải giải đáp những vấn đề đặt ra."
+          },
+          {
+            "id": "d",
+            "md": "Thực tiễn là tiêu chuẩn của chân lý."
+          }
+        ],
+        "answer": "a"
+      },
+      {
+        "id": "s200_263",
+        "n": 263,
+        "type": "single",
+        "stem": "Chọn đáp án sai. Thực tiễn có vai trò như thế nào đối với nhận thức?",
+        "options": [
+          {
+            "id": "a",
+            "md": "Thực tiễn không có mối liên hệ với nhận thức."
+          },
+          {
+            "id": "b",
+            "md": "Thực tiễn là động lực của nhận thức."
+          },
+          {
+            "id": "c",
+            "md": "Thực tiễn là mục đích của nhận thức."
+          },
+          {
+            "id": "d",
+            "md": "Thực tiễn là cơ sở của nhận thức."
+          }
+        ],
+        "answer": "a"
+      },
+      {
+        "id": "s200_264",
+        "n": 264,
+        "type": "single",
+        "stem": "Quan niệm “Không ai đếm cua trong lỗ” thể hiện quan điểm nào sau đây?",
+        "options": [
+          {
+            "id": "a",
+            "md": "Trong thực tiễn phải đặc biệt chú trọng hiện thực."
+          },
+          {
+            "id": "b",
+            "md": "Trong thực tiễn phải dựa vào hiện thực nhưng không bỏ qua khả năng."
+          },
+          {
+            "id": "c",
+            "md": "Phải chú ý đến khả năng để biến khả năng thành hiện thực."
+          },
+          {
+            "id": "d",
+            "md": "Tất cả các đáp án đều sai."
+          }
+        ],
+        "answer": "a",
+        "lockOptions": true
+      },
+      {
+        "id": "s200_265",
+        "n": 265,
+        "type": "single",
+        "stem": "Theo Triết học Mác - Lênin, luận điểm nào sau đây là sai?",
+        "options": [
+          {
+            "id": "a",
+            "md": "Nhận thức cảm tính gắn liền với thực tiễn."
+          },
+          {
+            "id": "b",
+            "md": "Nhận thức cảm tính chưa phân biệt được cái bản chất với cái không bản chất."
+          },
+          {
+            "id": "c",
+            "md": "Nhận thức cảm tính phản ánh sai sự vật."
+          },
+          {
+            "id": "d",
+            "md": "Nhận thức cảm tính chưa phản ánh đầy đủ và sâu sắc sự vật."
+          }
+        ],
+        "answer": "c"
+      },
+      {
+        "id": "s200_266",
+        "n": 266,
+        "type": "single",
+        "stem": "Theo Triết học Mác - Lênin, hình thức nhận thức tri giác là:",
+        "options": [
+          {
+            "id": "a",
+            "md": "Tổng hợp của nhiều cảm giác."
+          },
+          {
+            "id": "b",
+            "md": "Sự kết nối trực tiếp từ bộ não con người."
+          },
+          {
+            "id": "c",
+            "md": "Sự tưởng tượng của chủ thể nhận thức."
+          },
+          {
+            "id": "d",
+            "md": "Những suy luận của chủ thể nhận thức với những tri thức được tích lũy trước đó."
+          }
+        ],
+        "answer": "a"
+      },
+      {
+        "id": "s200_267",
+        "n": 267,
+        "type": "single",
+        "stem": "Đặc điểm cơ bản của giai đoạn nhận thức cảm tính là gì?",
+        "options": [
+          {
+            "id": "a",
+            "md": "Nhận thức mới chỉ phản ánh được cái hiện tượng, cái biểu hiện bên ngoài của sự vật cụ thể."
+          },
+          {
+            "id": "b",
+            "md": "Nhận thức được chiều sâu bên trong của sự vật, hiện tượng."
+          },
+          {
+            "id": "c",
+            "md": "Nhận thức được nội dung bên trong của sự vật, hiện tượng."
+          },
+          {
+            "id": "d",
+            "md": "Nhận thức được cái bản chất của sự vật, hiện tượng."
+          }
+        ],
+        "answer": "a"
+      },
+      {
+        "id": "s200_268",
+        "n": 268,
+        "type": "single",
+        "stem": "Theo Triết học Mác - Lênin, hình thức tư duy suy luận là gì?",
+        "options": [
+          {
+            "id": "a",
+            "md": "Hình thức của tư duy liên kết các phán đoán lại với nhau để rút ra một tri thức mới."
+          },
+          {
+            "id": "b",
+            "md": "Những lập luận được suy ra từ sự quan sát ngẫu nhiên."
+          },
+          {
+            "id": "c",
+            "md": "Những suy đoán dựa trên một hiện tượng tự phát."
+          },
+          {
+            "id": "d",
+            "md": "Những liên kết được suy ra từ sự quan sát một hiện tượng."
+          }
+        ],
+        "answer": "a"
+      },
+      {
+        "id": "s200_269",
+        "n": 269,
+        "type": "single",
+        "stem": "Theo Triết học Mác - Lênin, đặc điểm cơ bản của giai đoạn nhận thức lý tính là:",
+        "options": [
+          {
+            "id": "a",
+            "md": "Phản ánh trừu tượng, khái quát những đặc điểm chung, bản chất của các sự vật hiện tượng."
+          },
+          {
+            "id": "b",
+            "md": "Kết quả của sự tổng hợp các đặc điểm, tính chất của một nhóm các sự vật."
+          },
+          {
+            "id": "c",
+            "md": "Phản ánh được cái hiện tượng, cái biểu hiện bên ngoài của sự vật cụ thể."
+          },
+          {
+            "id": "d",
+            "md": "Tri thức phù hợp giữa chủ thể nhận thức với hoạt động tinh thần của con người."
+          }
+        ],
+        "answer": "a"
+      },
+      {
+        "id": "s200_270",
+        "n": 270,
+        "type": "single",
+        "stem": "Xác định đáp án đúng nhất. Trực quan sinh động và tư duy trừu tượng tồn tại như thế nào trong quá trình nhận thức?",
+        "options": [
+          {
+            "id": "a",
+            "md": "Vừa có tính độc lập tương đối, vừa có mối quan hệ biện chứng."
+          },
+          {
+            "id": "b",
+            "md": "Có tính độc lập tương đối, siêu hình."
+          },
+          {
+            "id": "c",
+            "md": "Trong mối quan hệ độc lập tuyệt đối với nhau."
+          },
+          {
+            "id": "d",
+            "md": "Không tác động qua lại với nhau."
+          }
+        ],
+        "answer": "a"
+      },
+      {
+        "id": "s200_271",
+        "n": 271,
+        "type": "single",
+        "stem": "Theo Triết học Mác - Lênin, tính cụ thể của chân lý là gì?",
+        "options": [
+          {
+            "id": "a",
+            "md": "Luôn phản ánh sự vật, hiện tượng trong một điều kiện cụ thể."
+          },
+          {
+            "id": "b",
+            "md": "Luôn phản ánh sự vật, hiện tượng với những hoàn cảnh lịch sử cụ thể."
+          },
+          {
+            "id": "c",
+            "md": "Luôn phản ánh sự vật, hiện tượng trong một không gian và thời gian xác định."
+          },
+          {
+            "id": "d",
+            "md": "Bao gồm tất cả các đáp án."
+          }
+        ],
+        "answer": "d",
+        "lockOptions": true
+      },
+      {
+        "id": "s200_272",
+        "n": 272,
+        "type": "single",
+        "stem": "Xác định quan niệm sai về chân lý dưới góc độ của Triết học Mác - Lênin?",
+        "options": [
+          {
+            "id": "a",
+            "md": "Chân lý vừa có tính cụ thể, vừa có tính trừu tượng."
+          },
+          {
+            "id": "b",
+            "md": "Nội dung của chân lý có tính khách quan, hình thức biểu hiện mang tính chủ quan."
+          },
+          {
+            "id": "c",
+            "md": "Chân lý bao giờ cũng cụ thể, không có chân lý trừu tượng."
+          },
+          {
+            "id": "d",
+            "md": "Chân lý không phải bao giờ cũng thuộc về số đông."
+          }
+        ],
+        "answer": "a"
+      },
+      {
+        "id": "s200_273",
+        "n": 273,
+        "type": "single",
+        "stem": "Chọn đáp án sai; theo Triết học Mác - Lênin, chân lý có tính chất",
+        "options": [
+          {
+            "id": "a",
+            "md": "Trừu tượng."
+          },
+          {
+            "id": "b",
+            "md": "Khách quan."
+          },
+          {
+            "id": "c",
+            "md": "Tương đối."
+          },
+          {
+            "id": "d",
+            "md": "Tuyệt đối."
+          }
+        ],
+        "answer": "a"
+      },
+      {
+        "id": "s200_274",
+        "n": 274,
+        "type": "single",
+        "stem": "Theo C.Mác, điểm khác nhau cơ bản giữa các nền kinh tế dựa trên tiêu chí nào?",
+        "options": [
+          {
+            "id": "a",
+            "md": "Phương thức sản xuất."
+          },
+          {
+            "id": "b",
+            "md": "Quan hệ sản xuất."
+          },
+          {
+            "id": "c",
+            "md": "Tư liệu sản xuất."
+          },
+          {
+            "id": "d",
+            "md": "Phương tiện lao động."
+          }
+        ],
+        "answer": "a"
+      },
+      {
+        "id": "s200_275",
+        "n": 275,
+        "type": "single",
+        "stem": "Tính chất của lực lượng sản xuất là",
+        "options": [
+          {
+            "id": "a",
+            "md": "Tính chất cá nhân, hoặc tính chất xã hội hóa."
+          },
+          {
+            "id": "b",
+            "md": "Tính chất xã hội, hoặc vai trò của xã hội hóa."
+          },
+          {
+            "id": "c",
+            "md": "Tính chất cộng đồng, hoặc tính chất xã hội hóa cao."
+          },
+          {
+            "id": "d",
+            "md": "Tính chất cộng đồng, hoặc tính chất xã hội hóa thấp."
+          }
+        ],
+        "answer": "a"
+      },
+      {
+        "id": "s200_276",
+        "n": 276,
+        "type": "single",
+        "stem": "Điền từ vào chỗ trống để hoàn thiện nhận định sau của C.Mác: “Những quan hệ xã hội đều gắn liền với những lực lượng sản xuất. Do có những lực lượng sản xuất mới, loài người thay đổi phương thức sản xuất của mình, và do thay đổi phương thức sản xuất, cách kiếm sống của mình, loài người thay đổi tất cả những quan hệ xã hội của mình. Cái cối xay quay bằng tay đưa lại xã hội có lãnh chúa, cái cối xay chạy bằng hơi nước đưa lại xã hội có…”.",
+        "options": [
+          {
+            "id": "a",
+            "md": "Nhà tư bản công nghiệp."
+          },
+          {
+            "id": "b",
+            "md": "Nhà tư bản nông nghiệp."
+          },
+          {
+            "id": "c",
+            "md": "Nhà nước phong kiến."
+          },
+          {
+            "id": "d",
+            "md": "Nhà nước nguyên thủy."
+          }
+        ],
+        "answer": "a"
+      },
+      {
+        "id": "s200_277",
+        "n": 277,
+        "type": "single",
+        "stem": "Sự phù hợp của quan hệ sản xuất với trình độ phát triển của lực lượng sản xuất đòi hỏi",
+        "options": [
+          {
+            "id": "a",
+            "md": "Khách quan của nền sản xuất."
+          },
+          {
+            "id": "b",
+            "md": "Khách quan ngẫu nhiên của nền sản xuất tinh thần."
+          },
+          {
+            "id": "c",
+            "md": "Chủ quan của nền sản xuất."
+          },
+          {
+            "id": "d",
+            "md": "Chủ quan ngẫu nhiên của nền sản xuất xã hội."
+          }
+        ],
+        "answer": "a"
+      },
+      {
+        "id": "s200_278",
+        "n": 278,
+        "type": "single",
+        "stem": "Khuynh hướng của sản xuất là không ngừng biến đổi và phát triển. Sự biến đổi đó bao giờ cũng bắt đầu từ",
+        "options": [
+          {
+            "id": "a",
+            "md": "Sự biến đổi, phát triển của lực lượng sản xuất."
+          },
+          {
+            "id": "b",
+            "md": "Sự biến đổi, phát triển của quan hệ sản xuất về cách thức tổ chức quản lý."
+          },
+          {
+            "id": "c",
+            "md": "Sự biến đổi, phát triển của quan hệ sở hữu tư liệu sản xuất."
+          },
+          {
+            "id": "d",
+            "md": "Sự biến đổi, phát triển của quan hệ phân phối sản phẩm."
+          }
+        ],
+        "answer": "a"
+      },
+      {
+        "id": "s200_279",
+        "n": 279,
+        "type": "single",
+        "stem": "Quy luật xã hội nào giữ vai trò quyết định đối với sự vận động, phát triển của xã hội?",
+        "options": [
+          {
+            "id": "a",
+            "md": "Quy luật về sự phù hợp của quan hệ sản xuất với trình độ phát triển của lực lượng sản xuất."
+          },
+          {
+            "id": "b",
+            "md": "Quy luật về sự phù hợp của quan hệ sản xuất với trình độ phát triển của quan hệ sản xuất."
+          },
+          {
+            "id": "c",
+            "md": "Quy luật về sự phù hợp của quan hệ sản xuất với trình độ phát triển của quan hệ phân phối sản phẩm."
+          },
+          {
+            "id": "d",
+            "md": "Quy luật về sự phù hợp của quan hệ sản xuất với trình độ phát triển của quan hệ sở hữu và cách thức tổ chức quản lý."
+          }
+        ],
+        "answer": "a"
+      },
+      {
+        "id": "s200_280",
+        "n": 280,
+        "type": "single",
+        "stem": "Chủ trương thực hiện nhất quán cơ cấu kinh tế nhiều thành phần ở Việt Nam hiện nay là:",
+        "options": [
+          {
+            "id": "a",
+            "md": "Sự vận dụng đúng đắn quy luật về sự phù hợp của quan hệ sản xuất với trình độ phát triển của lực lượng sản xuất."
+          },
+          {
+            "id": "b",
+            "md": "Sự vận dụng không đúng đắn quy luật về sự sai lầm của quan hệ sản xuất với trình độ phát triển của lực lượng sản xuất."
+          },
+          {
+            "id": "c",
+            "md": "Sự vận dụng chủ quan quy luật về quan hệ sản xuất với trình độ phát triển của lực lượng sản xuất."
+          },
+          {
+            "id": "d",
+            "md": "Sự vận dụng một cách tự phát quy luật về quan hệ sản xuất với trình độ phát triển của lực lượng sản xuất."
+          }
+        ],
+        "answer": "a"
+      },
+      {
+        "id": "s200_281",
+        "n": 281,
+        "type": "single",
+        "stem": "Mô hình nào sau đây là sự vận dụng quy luật quan hệ sản xuất phù hợp với trình độ phát triển lực lượng sản xuất trong phát triển kinh tế ở Việt Nam hiện nay?",
+        "options": [
+          {
+            "id": "a",
+            "md": "Nền kinh tế thị trường định hướng xã hội chủ nghĩa."
+          },
+          {
+            "id": "b",
+            "md": "Nền kinh tế tự cấp, tự túc định hướng xã hội chủ nghĩa."
+          },
+          {
+            "id": "c",
+            "md": "Nền kinh tế kế hoạch hóa định hướng xã hội chủ nghĩa."
+          },
+          {
+            "id": "d",
+            "md": "Nền kinh tế tư bản chủ nghĩa."
+          }
+        ],
+        "answer": "a"
+      },
+      {
+        "id": "s200_282",
+        "n": 282,
+        "type": "single",
+        "stem": "Cấu trúc của kiến trúc thượng tầng bao gồm",
+        "options": [
+          {
+            "id": "a",
+            "md": "Toàn bộ những quan điểm tư tưởng về chính trị, pháp quyền, đạo đức, tôn giáo, nghệ thuật, triết học… cùng với những thiết chế xã hội tương ứng."
+          },
+          {
+            "id": "b",
+            "md": "Toàn bộ những quan điểm tư tưởng về chính trị, tôn giáo, nghệ thuật, triết học… cùng với những thiết chế quan liêu."
+          },
+          {
+            "id": "c",
+            "md": "Toàn bộ những quan điểm về tư tưởng chính trị, pháp quyền, đạo đức, triết học… cùng với những thiết chế chủ quan duy ý chí."
+          },
+          {
+            "id": "d",
+            "md": "Toàn bộ những quan điểm về tư tưởng chính trị, pháp quyền, đạo đức, tôn giáo… cùng với những thiết chế ngẫu nhiên."
+          }
+        ],
+        "answer": "a"
+      },
+      {
+        "id": "s200_283",
+        "n": 283,
+        "type": "single",
+        "stem": "Mối quan hệ giữa lĩnh vực kinh tế và lĩnh vực chính trị của xã hội được khái quát trong quy luật nào?",
+        "options": [
+          {
+            "id": "a",
+            "md": "Quy luật về mối quan hệ biện chứng giữa cơ sở hạ tầng và kiến trúc thượng tầng."
+          },
+          {
+            "id": "b",
+            "md": "Quy luật về mối quan hệ ngẫu nhiên, không phù hợp giữa cơ sở hạ tầng và kiến trúc thượng tầng."
+          },
+          {
+            "id": "c",
+            "md": "Quy luật về mối quan hệ chủ quan giữa cơ sở hạ tầng và kiến trúc thượng tầng."
+          },
+          {
+            "id": "d",
+            "md": "Quy luật về mối quan hệ tự phát giữa cơ sở hạ tầng và kiến trúc thượng tầng."
+          }
+        ],
+        "answer": "a"
+      },
+      {
+        "id": "s200_284",
+        "n": 284,
+        "type": "single",
+        "stem": "Vai trò của kiến trúc thượng tầng là",
+        "options": [
+          {
+            "id": "a",
+            "md": "Vai trò bảo vệ, duy trì, củng cố lợi ích của giai cấp thống trị xã hội."
+          },
+          {
+            "id": "b",
+            "md": "Vai trò tích cực, tự giác của ý thức, tư tưởng."
+          },
+          {
+            "id": "c",
+            "md": "Sức mạnh vật chất của bộ máy tổ chức – thể chế."
+          },
+          {
+            "id": "d",
+            "md": "Bao gồm tất cả các đáp án."
+          }
+        ],
+        "answer": "d",
+        "lockOptions": true
+      },
+      {
+        "id": "s200_285",
+        "n": 285,
+        "type": "single",
+        "stem": "Đặc trưng của kiến trúc thượng tầng xã hội chủ nghĩa là",
+        "options": [
+          {
+            "id": "a",
+            "md": "Sự nhất trí về chính trị và tinh thần trong toàn xã hội."
+          },
+          {
+            "id": "b",
+            "md": "Sự nhất trí về tư tưởng chính trị và kinh tế."
+          },
+          {
+            "id": "c",
+            "md": "Sự nhất trí về kinh tế và văn hóa."
+          },
+          {
+            "id": "d",
+            "md": "Sự nhất trí về khoa học và giáo dục."
+          }
+        ],
+        "answer": "a"
+      },
+      {
+        "id": "s200_286",
+        "n": 286,
+        "type": "single",
+        "stem": "Điền từ vào chỗ trống để hoàn thiện định nghĩa giai cấp của V.I.Lênin: “Giai cấp là những tập đoàn người, mà một tập đoàn có thể … của các tập đoàn khác, do địa vị khác nhau của họ trong một chế độ kinh tế xã hội nhất định”",
+        "options": [
+          {
+            "id": "a",
+            "md": "Chiếm đoạt lao động."
+          },
+          {
+            "id": "b",
+            "md": "Chiếm đoạt của cải."
+          },
+          {
+            "id": "c",
+            "md": "Chiếm đoạt tư liệu sản xuất."
+          },
+          {
+            "id": "d",
+            "md": "Chiếm đoạt tài sản."
+          }
+        ],
+        "answer": "a"
+      },
+      {
+        "id": "s200_287",
+        "n": 287,
+        "type": "single",
+        "stem": "Theo Triết học Mác - Lênin, sự khác biệt cơ bản nhất giữa các giai cấp là",
+        "options": [
+          {
+            "id": "a",
+            "md": "Quyền sở hữu tư liệu sản xuất."
+          },
+          {
+            "id": "b",
+            "md": "Quyền phân phối sản phẩm."
+          },
+          {
+            "id": "c",
+            "md": "Quyền tổ chức quản lý."
+          },
+          {
+            "id": "d",
+            "md": "Quyền tham gia quản lý xã hội."
+          }
+        ],
+        "answer": "a"
+      },
+      {
+        "id": "s200_288",
+        "n": 288,
+        "type": "single",
+        "stem": "Một giai cấp chỉ thực sự thực hiện quyền thống trị của nó đối với toàn xã hội khi nào?",
+        "options": [
+          {
+            "id": "a",
+            "md": "Nắm được tư liệu sản xuất chủ yếu và quyền lực nhà nước."
+          },
+          {
+            "id": "b",
+            "md": "Nắm được tư liệu sản xuất và tổ chức sản xuất."
+          },
+          {
+            "id": "c",
+            "md": "Nắm được giai cấp tiến bộ và thành tựu khoa học."
+          },
+          {
+            "id": "d",
+            "md": "Nắm được quyền lực nhà nước và thành tựu khoa học."
+          }
+        ],
+        "answer": "a"
+      },
+      {
+        "id": "s200_289",
+        "n": 289,
+        "type": "single",
+        "stem": "Để xóa bỏ giai cấp trước hết phải xóa bỏ chế độ gì?",
+        "options": [
+          {
+            "id": "a",
+            "md": "Chế độ tư hữu."
+          },
+          {
+            "id": "b",
+            "md": "Chế độ người bóc lột người."
+          },
+          {
+            "id": "c",
+            "md": "Chế độ tư bản chủ nghĩa."
+          },
+          {
+            "id": "d",
+            "md": "Chế độ xã hội có phân chia thành đẳng cấp."
+          }
+        ],
+        "answer": "a"
+      },
+      {
+        "id": "s200_290",
+        "n": 290,
+        "type": "single",
+        "stem": "Theo C.Mác, \"sợi dây xuyên suốt toàn bộ lịch sử nhân loại\" là gì?",
+        "options": [
+          {
+            "id": "a",
+            "md": "Đấu tranh giai cấp."
+          },
+          {
+            "id": "b",
+            "md": "Lực lượng sản xuất."
+          },
+          {
+            "id": "c",
+            "md": "Quan hệ sản xuất."
+          },
+          {
+            "id": "d",
+            "md": "Cơ sở hạ tầng."
+          }
+        ],
+        "answer": "a"
+      },
+      {
+        "id": "s200_291",
+        "n": 291,
+        "type": "single",
+        "stem": "Thành tựu lớn nhất mà cuộc đấu tranh giai cấp đạt được là",
+        "options": [
+          {
+            "id": "a",
+            "md": "Xóa bỏ quan hệ sản xuất cũ, xác lập phương thức sản xuất mới tiến bộ."
+          },
+          {
+            "id": "b",
+            "md": "Trả thù giai cấp khác."
+          },
+          {
+            "id": "c",
+            "md": "Làm thay đổi đối tư tưởng giai cấp cầm quyền."
+          },
+          {
+            "id": "d",
+            "md": "Trả thù và làm thay đổi tư tưởng giai cấp cầm quyền."
+          }
+        ],
+        "answer": "a"
+      },
+      {
+        "id": "s200_292",
+        "n": 292,
+        "type": "single",
+        "stem": "Theo Triết học Mác - Lênin, cuộc đấu tranh của giai cấp vô sản chia thành mấy giai đoạn cơ bản?",
+        "options": [
+          {
+            "id": "a",
+            "md": "Hai giai đoạn cơ bản."
+          },
+          {
+            "id": "b",
+            "md": "Ba giai đoạn cơ bản."
+          },
+          {
+            "id": "c",
+            "md": "Bốn giai đoạn cơ bản."
+          },
+          {
+            "id": "d",
+            "md": "Năm giai đoạn cơ bản."
+          }
+        ],
+        "answer": "a"
+      },
+      {
+        "id": "s200_293",
+        "n": 293,
+        "type": "single",
+        "stem": "Đặc trưng cơ bản nhất của dân tộc là:",
+        "options": [
+          {
+            "id": "a",
+            "md": "Ngôn ngữ."
+          },
+          {
+            "id": "b",
+            "md": "Lao động."
+          },
+          {
+            "id": "c",
+            "md": "Thống nhất về kinh tế."
+          },
+          {
+            "id": "d",
+            "md": "Sống trên vùng lãnh thổ nhất định."
+          }
+        ],
+        "answer": "c"
+      },
+      {
+        "id": "s200_294",
+        "n": 294,
+        "type": "single",
+        "stem": "Sự xuất hiện chế độ tư hữu; sự bất bình đẳng, sự phân hóa giai cấp diễn ra phổ biến; xuất hiện giai cấp thống trị và giai cấp bị thống trị, bắt đầu vào giai đoạn nào?",
+        "options": [
+          {
+            "id": "a",
+            "md": "Cuối của xã hội cộng sản nguyên thủy."
+          },
+          {
+            "id": "b",
+            "md": "Cuối của xã hội chiếm hữu nô lệ."
+          },
+          {
+            "id": "c",
+            "md": "Cuối của xã hội phong kiến."
+          },
+          {
+            "id": "d",
+            "md": "Cuối của xã hội tư bản chủ nghĩa."
+          }
+        ],
+        "answer": "a"
+      },
+      {
+        "id": "s200_295",
+        "n": 295,
+        "type": "single",
+        "stem": "Theo Triết học Mác - Lênin, cuộc đấu tranh giai cấp đầu tiên mang tính quyết liệt thời cổ đại dẫn đến sự ra đời của nhà nước là",
+        "options": [
+          {
+            "id": "a",
+            "md": "Giai cấp nô lệ và giai cấp chủ nô."
+          },
+          {
+            "id": "b",
+            "md": "Giai cấp địa chủ và giai cấp nông dân."
+          },
+          {
+            "id": "c",
+            "md": "Giai cấp tư sản và giai cấp vô sản."
+          },
+          {
+            "id": "d",
+            "md": "Tất cả các đáp án đều đúng."
+          }
+        ],
+        "answer": "a",
+        "lockOptions": true
       }
     ]
   }

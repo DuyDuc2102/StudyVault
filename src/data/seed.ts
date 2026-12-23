@@ -14,7 +14,7 @@ export function createSeedVault(): VaultStore {
         slug: 'triet-gk1',
         title: 'Triết học Mác – Lênin',
         description:
-          'Ngân hàng câu hỏi ôn tập môn **Triết học Mác – Lênin** gồm **3 phần · 1.030 câu hỏi trắc nghiệm** (đã lọc trùng).\n\n- **Phần 1**: 282 câu\n- **Phần 2**: 553 câu\n- **S200**: 195 câu\n\nHỗ trợ **Luyện tập**, **Thi thử**, lọc **khoảng câu**, **Kho đáp án**, tìm không dấu và giữ nguyên thứ tự cho **42 câu** có `lockOptions`.',
+          'Ngân hàng câu hỏi ôn tập môn **Triết học Mác – Lênin** gồm **3 phần · 1.130 câu hỏi trắc nghiệm** (đã lọc trùng).\n\n- **Phần 1**: 282 câu\n- **Phần 2**: 553 câu\n- **S200**: 295 câu\n\nHỗ trợ **Luyện tập**, **Thi thử**, lọc **khoảng câu**, **Kho đáp án**, tìm không dấu và giữ nguyên thứ tự cho **54 câu** có `lockOptions`.',
         color: 'indigo',
         icon: './triet-logo.jpg',
         visibility: 'public',
@@ -32,7 +32,7 @@ export function createSeedVault(): VaultStore {
         type: 'quiz',
         title: 'Ngân hàng câu hỏi · Triết học Mác – Lênin',
         summary:
-          '1.030 câu trắc nghiệm đã lọc trùng, chia 3 phần (Phần 1: 282 câu · Phần 2: 553 câu · S200: 195 câu), giữ nguyên 42 câu khoá thứ tự phương án.',
+          '1.130 câu trắc nghiệm đã lọc trùng, chia 3 phần (Phần 1: 282 câu · Phần 2: 553 câu · S200: 295 câu), giữ nguyên 54 câu khoá thứ tự phương án.',
         groupLabel: 'Ôn thi',
         order: 0,
         status: 'published',

@@ -224,7 +224,7 @@ describe('grading & normalization', () => {
 });
 
 describe('Triết học Mác – Lênin seed dataset', () => {
-  it('contains only the real Triết học space with 1,030 deduplicated questions and 42 locked options', () => {
+  it('contains only the real Triết học space with 1,130 deduplicated questions and 54 locked options', () => {
     const vault = createSeedVault();
     expect(vault.spaces.some((s) => s.id === 'space_starter')).toBe(false);
     expect(vault.spaces.map((s) => s.id)).toEqual(['space_triet_gk1']);
@@ -232,7 +232,7 @@ describe('Triết học Mác – Lênin seed dataset', () => {
     expect(quiz).toBeDefined();
     expect(quiz!.sections.length).toBe(3);
     const allQs = quiz!.sections.flatMap((s) => s.questions);
-    expect(allQs.length).toBe(1030);
-    expect(allQs.filter((q) => q.lockOptions).length).toBe(42);
+    expect(allQs.length).toBe(1130);
+    expect(allQs.filter((q) => q.lockOptions).length).toBe(54);
   });
 });
