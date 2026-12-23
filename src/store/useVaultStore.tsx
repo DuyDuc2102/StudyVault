@@ -33,15 +33,30 @@ function loadVault(): VaultStore {
       const hasTrietSpace = parsed.spaces.some((s) => s.id === 'space_triet_gk1');
       const hasTrietItem = parsed.items.some((i) => i.id === 'item_triet_ngan_hang');
       const needsTrietLogo = parsed.spaces.some((s) => s.id === 'space_triet_gk1' && s.icon === '🏛️');
+      const needsTrietRename =
+        parsed.spaces.some((s) => s.id === 'space_triet_gk1' && s.title.includes('Giữa kỳ 1')) ||
+        parsed.items.some((i) => i.id === 'item_triet_ngan_hang' && i.groupLabel.includes('Giữa kỳ 1'));
 
-      if (!hadDemoSpace && !hadDemoItem && !needsTrietLogo) {
+      if (!hadDemoSpace && !hadDemoItem && !needsTrietLogo && !needsTrietRename) {
         return parsed;
       }
 
       const spaces = parsed.spaces
         .filter((s) => s.id !== DEMO_SPACE_ID)
-        .map((s) => (s.id === 'space_triet_gk1' && s.icon === '🏛️' ? { ...s, icon: './triet-logo.jpg' } : s));
-      const items = parsed.items.filter((i) => i.spaceId !== DEMO_SPACE_ID && !DEMO_ITEM_IDS.has(i.id));
+        .map((s) => {
+          if (s.id !== 'space_triet_gk1') return s;
+          return {
+            ...s,
+            icon: s.icon === '🏛️' ? './triet-logo.jpg' : s.icon,
+            title: s.title.replace(' · Giữa kỳ 1', ''),
+            description: s.description.replace(' (Giữa kỳ 1)', ''),
+          };
+        });
+      const items = parsed.items
+        .filter((i) => i.spaceId !== DEMO_SPACE_ID && !DEMO_ITEM_IDS.has(i.id))
+        .map((i) =>
+          i.id === 'item_triet_ngan_hang' ? { ...i, groupLabel: i.groupLabel.replace('Ôn thi Giữa kỳ 1', 'Ôn thi') } : i
+        );
 
       if (!hasTrietSpace) {
         spaces.unshift(...seed.spaces);
