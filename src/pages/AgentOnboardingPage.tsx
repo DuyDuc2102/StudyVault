@@ -1,5 +1,5 @@
-import React, { useMemo, useState } from 'react';
-import { useNavigate } from 'react-router';
+import React, { useEffect, useMemo, useState } from 'react';
+import { useNavigate, useSearchParams } from 'react-router';
 import { ArrowRight, Bot, Check, Copy, Download } from 'lucide-react';
 import { buildInstructionsMarkdown, PROMPT_TEMPLATES } from '../ai/templates';
 import { Badge } from '../components/ui/Badge';
@@ -8,9 +8,20 @@ import { useNotify } from '../components/ui/Toast';
 
 export const AgentOnboardingPage: React.FC = () => {
   const navigate = useNavigate();
+  const [searchParams] = useSearchParams();
   const { notify } = useNotify();
-  const [selectedId, setSelectedId] = useState(PROMPT_TEMPLATES[0].id);
+  const [selectedId, setSelectedId] = useState(() => {
+    const tid = searchParams.get('template');
+    return PROMPT_TEMPLATES.some((t) => t.id === tid) ? tid! : PROMPT_TEMPLATES[0].id;
+  });
   const [copied, setCopied] = useState(false);
+
+  useEffect(() => {
+    const tid = searchParams.get('template');
+    if (tid && PROMPT_TEMPLATES.some((t) => t.id === tid)) {
+      setSelectedId(tid);
+    }
+  }, [searchParams]);
 
   const selected = PROMPT_TEMPLATES.find((t) => t.id === selectedId) ?? PROMPT_TEMPLATES[0];
   const prompt = useMemo(() => selected.render(), [selected]);

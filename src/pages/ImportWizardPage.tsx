@@ -1,4 +1,4 @@
-import React, { useMemo, useState } from 'react';
+import React, { useEffect, useMemo, useState } from 'react';
 import { useNavigate, useSearchParams } from 'react-router';
 import {
   AlertTriangle,
@@ -56,6 +56,18 @@ export const ImportWizardPage: React.FC = () => {
     for (const opt of initialTemplate.options) o[opt.key] = opt.defaultValue;
     return o;
   });
+
+  useEffect(() => {
+    const tid = searchParams.get('template');
+    if (!tid) return;
+    const found = getTemplateById(tid);
+    if (found && found.id !== template.id) {
+      setTemplate(found);
+      const o: Record<string, string | number | boolean> = {};
+      for (const opt of found.options) o[opt.key] = opt.defaultValue;
+      setOpts(o);
+    }
+  }, [searchParams, template.id]);
   const [copiedPrompt, setCopiedPrompt] = useState(false);
 
   const [rawPaste, setRawPaste] = useState('');
