@@ -30,7 +30,7 @@ export function createSeedVault(): VaultStore {
         description:
           'Ứng dụng ôn tập cuối kỳ **Toán Cao Cấp (CKTCC1)** tích hợp đầy đủ **5 chuyên mục** và **2 tài liệu PDF**.\n\n- **Lộ trình 7 ngày**: theo dõi tiến độ từng ngày theo ma trận 25 câu\n- **Công thức & Ví dụ**: tổng hợp lý thuyết, mẹo tránh bẫy, hiển thị KaTeX\n- **Luyện tập & BT Slide**: luyện tập có lời giải chi tiết\n- **Đề thi thử 25 câu** & **Kho BT + Đề minh họa**: hỗ trợ luyện tập và thi thử bấm giờ',
         color: 'sky',
-        icon: '📐',
+        icon: './toan-logo.jpg',
         visibility: 'public',
         listed: true,
         status: 'published',

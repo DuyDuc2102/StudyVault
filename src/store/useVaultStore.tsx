@@ -33,6 +33,7 @@ function loadVault(): VaultStore {
       const hasTrietSpace = parsed.spaces.some((s) => s.id === 'space_triet_gk1');
       const hasTrietItem = parsed.items.some((i) => i.id === 'item_triet_ngan_hang');
       const needsTrietLogo = parsed.spaces.some((s) => s.id === 'space_triet_gk1' && s.icon === '🏛️');
+      const needsToanLogo = parsed.spaces.some((s) => s.id === 'space_toan_cc1' && s.icon === '📐');
       const needsTrietRename =
         parsed.spaces.some((s) => s.id === 'space_triet_gk1' && s.title.includes('Giữa kỳ 1')) ||
         parsed.items.some((i) => i.id === 'item_triet_ngan_hang' && i.groupLabel.includes('Giữa kỳ 1'));
@@ -46,6 +47,7 @@ function loadVault(): VaultStore {
         !hadDemoSpace &&
         !hadDemoItem &&
         !needsTrietLogo &&
+        !needsToanLogo &&
         !needsTrietRename &&
         !needsTrietDedup &&
         !needsToanCcMigration
@@ -58,6 +60,12 @@ function loadVault(): VaultStore {
       const spaces = parsed.spaces
         .filter((s) => s.id !== DEMO_SPACE_ID)
         .map((s) => {
+          if (s.id === 'space_toan_cc1') {
+            return {
+              ...s,
+              icon: s.icon === '📐' ? './toan-logo.jpg' : s.icon,
+            };
+          }
           if (s.id !== 'space_triet_gk1') return s;
           return {
             ...s,
