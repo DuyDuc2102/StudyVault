@@ -1,9 +1,10 @@
-import React, { useEffect } from 'react';
+import React, { useEffect, useState } from 'react';
 import { Link, useLocation, useNavigate } from 'react-router';
 import {
   Bot,
   FolderKanban,
   Home,
+  Image as ImageIcon,
   Moon,
   Search,
   Sparkles,
@@ -12,6 +13,8 @@ import {
 } from 'lucide-react';
 import { useI18n } from '../i18n';
 import { useTheme } from '../theme/ThemeProvider';
+import { WallpaperBackdrop } from '../theme/WallpaperProvider';
+import { WallpaperModal } from './WallpaperModal';
 
 export const Layout: React.FC<{ children: React.ReactNode; fullWidth?: boolean }> = ({
   children,
@@ -21,6 +24,7 @@ export const Layout: React.FC<{ children: React.ReactNode; fullWidth?: boolean }
   const { resolved, cycleTheme } = useTheme();
   const loc = useLocation();
   const navigate = useNavigate();
+  const [wallpaperOpen, setWallpaperOpen] = useState(false);
 
   useEffect(() => {
     const onKey = (e: KeyboardEvent) => {
@@ -44,8 +48,9 @@ export const Layout: React.FC<{ children: React.ReactNode; fullWidth?: boolean }
   ];
 
   return (
-    <div className="min-h-screen flex flex-col bg-bg text-text">
-      <header className="sticky top-0 z-40 h-14 bg-surface/95 backdrop-blur border-b border-border sv-no-print">
+    <div className="relative min-h-screen flex flex-col bg-bg text-text">
+      <WallpaperBackdrop />
+      <header className="sticky top-0 z-40 h-14 bg-surface/90 backdrop-blur border-b border-border sv-no-print">
         <div className="h-full max-w-7xl mx-auto px-3 sm:px-6 flex items-center justify-between gap-2">
           <Link to="/" className="flex items-center gap-2 font-semibold text-base text-text shrink-0">
             <img
@@ -94,6 +99,15 @@ export const Layout: React.FC<{ children: React.ReactNode; fullWidth?: boolean }
             </button>
             <button
               type="button"
+              onClick={() => setWallpaperOpen(true)}
+              className="p-2 rounded-md text-muted hover:text-text hover:bg-surface-2 cursor-pointer min-w-[40px] min-h-[40px] flex items-center justify-center"
+              aria-label="Cài đặt hình nền"
+              data-tooltip="Hình nền"
+            >
+              <ImageIcon className="w-4 h-4" />
+            </button>
+            <button
+              type="button"
               onClick={cycleTheme}
               className="p-2 rounded-md text-muted hover:text-text hover:bg-surface-2 cursor-pointer min-w-[40px] min-h-[40px] flex items-center justify-center"
               aria-label="Đổi giao diện sáng/tối"
@@ -104,9 +118,11 @@ export const Layout: React.FC<{ children: React.ReactNode; fullWidth?: boolean }
         </div>
       </header>
 
-      <main className={`flex-1 pb-20 md:pb-10 ${fullWidth ? '' : 'max-w-7xl w-full mx-auto px-3 sm:px-6 py-5 sm:py-6'}`}>
+      <main className={`relative z-10 flex-1 pb-20 md:pb-10 ${fullWidth ? '' : 'max-w-7xl w-full mx-auto px-3 sm:px-6 py-5 sm:py-6'}`}>
         {children}
       </main>
+
+      <WallpaperModal open={wallpaperOpen} onClose={() => setWallpaperOpen(false)} />
 
       {/* Mobile bottom nav (< 768px) */}
       <nav

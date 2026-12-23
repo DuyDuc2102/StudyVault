@@ -14,32 +14,35 @@ import { SearchPage } from './pages/SearchPage';
 import { SpacePage } from './pages/SpacePage';
 import { VaultProvider } from './store/useVaultStore';
 import { ThemeProvider } from './theme/ThemeProvider';
+import { WallpaperProvider } from './theme/WallpaperProvider';
 
 export const App: React.FC = () => {
   return (
     <ThemeProvider>
-      <I18nProvider>
-        <ToastProvider>
-          <VaultProvider>
-            <HashRouter>
-              <Layout>
-                <Routes>
-                  <Route path="/" element={<HomePage />} />
-                  <Route path="/s/:spaceSlug" element={<SpacePage />} />
-                  <Route path="/s/:spaceSlug/:itemSlug" element={<ItemRouterPage />} />
-                  <Route path="/manage" element={<ManagePage />} />
-                  <Route path="/manage/quiz/:itemId" element={<QuizEditorPage />} />
-                  <Route path="/import" element={<ImportWizardPage />} />
-                  <Route path="/agent" element={<AgentOnboardingPage />} />
-                  <Route path="/me" element={<ProgressPage />} />
-                  <Route path="/search" element={<SearchPage />} />
-                  <Route path="*" element={<HomePage />} />
-                </Routes>
-              </Layout>
-            </HashRouter>
-          </VaultProvider>
-        </ToastProvider>
-      </I18nProvider>
+      <WallpaperProvider>
+        <I18nProvider>
+          <ToastProvider>
+            <VaultProvider>
+              <HashRouter>
+                <Layout>
+                  <Routes>
+                    <Route path="/" element={<HomePage />} />
+                    <Route path="/s/:spaceSlug" element={<SpacePage />} />
+                    <Route path="/s/:spaceSlug/:itemSlug" element={<ItemRouterPage />} />
+                    <Route path="/manage" element={<ManagePage />} />
+                    <Route path="/manage/quiz/:itemId" element={<QuizEditorPage />} />
+                    <Route path="/import" element={<ImportWizardPage />} />
+                    <Route path="/agent" element={<AgentOnboardingPage />} />
+                    <Route path="/me" element={<ProgressPage />} />
+                    <Route path="/search" element={<SearchPage />} />
+                    <Route path="*" element={<HomePage />} />
+                  </Routes>
+                </Layout>
+              </HashRouter>
+            </VaultProvider>
+          </ToastProvider>
+        </I18nProvider>
+      </WallpaperProvider>
     </ThemeProvider>
   );
 };
