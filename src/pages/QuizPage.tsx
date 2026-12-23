@@ -318,10 +318,11 @@ export const QuizPage: React.FC = () => {
         return;
       }
       if (view !== 'play' || !session) return;
+      if (e.isComposing || e.ctrlKey || e.metaKey || e.altKey) return;
       const target = e.target as HTMLElement | null;
       const tag = target?.tagName?.toLowerCase();
-      if (tag === 'input' || tag === 'textarea') {
-        if (e.key === 'Enter' && !e.shiftKey) {
+      if (tag === 'input' || tag === 'textarea' || tag === 'select' || target?.isContentEditable) {
+        if (e.key === 'Enter' && !e.shiftKey && tag !== 'select') {
           e.preventDefault();
           setSession((prev) =>
             prev ? { ...prev, currentIndex: Math.min(prev.questionIds.length - 1, prev.currentIndex + 1) } : prev
@@ -339,20 +340,57 @@ export const QuizPage: React.FC = () => {
         setSession((prev) =>
           prev ? { ...prev, currentIndex: Math.min(prev.questionIds.length - 1, prev.currentIndex + 1) } : prev
         );
-      } else if (e.key === 'ArrowLeft') {
+        return;
+      }
+      if (e.key === 'ArrowLeft') {
         e.preventDefault();
         setSession((prev) => (prev ? { ...prev, currentIndex: Math.max(0, prev.currentIndex - 1) } : prev));
-      } else if (entry.q.type === 'single' && entry.q.options) {
-        const keyMap: Record<string, number> = { '1': 0, '2': 1, '3': 2, '4': 3, a: 0, b: 1, c: 2, d: 3 };
-        const idx = keyMap[e.key.toLowerCase()];
-        if (idx !== undefined) {
-          const order = session.optionOrders[entry.q.id] ?? entry.q.options.map((o) => o.id);
-          const optId = order[idx];
-          if (optId) {
-            e.preventDefault();
-            setAnswer(entry.q.id, optId, session.mode === 'practice');
-          }
+        return;
+      }
+
+      const keyMap: Record<string, number> = {
+        '1': 0,
+        '2': 1,
+        '3': 2,
+        '4': 3,
+        a: 0,
+        b: 1,
+        c: 2,
+        d: 3,
+      };
+      const codeMap: Record<string, number> = {
+        Digit1: 0,
+        Digit2: 1,
+        Digit3: 2,
+        Digit4: 3,
+        Numpad1: 0,
+        Numpad2: 1,
+        Numpad3: 2,
+        Numpad4: 3,
+      };
+      const idx = keyMap[e.key.toLowerCase()] ?? codeMap[e.code];
+      if (idx === undefined) return;
+
+      if (entry.q.type === 'single' && entry.q.options) {
+        const order = session.optionOrders[entry.q.id] ?? entry.q.options.map((o) => o.id);
+        const optId = order[idx];
+        if (optId) {
+          e.preventDefault();
+          setAnswer(entry.q.id, optId, session.mode === 'practice');
         }
+      } else if (entry.q.type === 'multiple' && entry.q.options) {
+        const order = session.optionOrders[entry.q.id] ?? entry.q.options.map((o) => o.id);
+        const optId = order[idx];
+        if (optId) {
+          e.preventDefault();
+          const curAns = session.answers[entry.q.id];
+          const prev = Array.isArray(curAns) ? curAns : [];
+          const next = prev.includes(optId) ? prev.filter((x) => x !== optId) : [...prev, optId];
+          setAnswer(entry.q.id, next, false);
+        }
+      } else if (entry.q.type === 'true_false' && (idx === 0 || idx === 1)) {
+        e.preventDefault();
+        setAnswer(entry.q.id, idx === 0, session.mode === 'practice');
       }
     };
     window.addEventListener('keydown', onKey);
@@ -641,7 +679,7 @@ export const QuizPage: React.FC = () => {
     return (
       <div className="max-w-3xl mx-auto space-y-4">
         {/* Top bar */}
-        <div className="flex items-center justify-between gap-2 p-2.5 bg-surface border border-border rounded-lg sticky top-16 z-20">
+        <div className="flex items-center justify-between gap-2 p-2.5 bg-surface border border-border rounded-lg sticky top-16 md:top-3 z-20">
           <Button variant="ghost" size="sm" onClick={() => setView('setup')}>
             <ArrowLeft className="w-4 h-4" /> Thoát
           </Button>

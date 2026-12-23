@@ -141,7 +141,7 @@ export const LessonPage: React.FC = () => {
   return (
     <div className="space-y-4">
       {/* Reading progress bar */}
-      <div className="fixed top-14 left-0 right-0 h-0.5 bg-transparent z-30 sv-no-print">
+      <div className="fixed top-14 md:top-0 left-0 right-0 h-0.5 bg-transparent z-30 sv-no-print pointer-events-none">
         <div className="h-full bg-accent transition-[width] duration-150" style={{ width: `${readProgress}%` }} />
       </div>
 
@@ -220,7 +220,7 @@ export const LessonPage: React.FC = () => {
       ) : (
         <div className="grid grid-cols-1 lg:grid-cols-[15rem_1fr] gap-6 items-start">
           {/* Desktop TOC */}
-          <aside className="hidden lg:block sticky top-20 space-y-4 sv-no-print">
+          <aside className="hidden lg:block sticky top-6 space-y-4 sv-no-print">
             <div className="relative">
               <Search className="w-3.5 h-3.5 text-muted absolute left-2.5 top-1/2 -translate-y-1/2" />
               <input
