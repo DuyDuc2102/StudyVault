@@ -30,7 +30,7 @@ export const Modal: React.FC<ModalProps> = ({ open, onClose, title, size = 'md',
 
   return (
     <div
-      className="fixed inset-0 z-50 flex items-end sm:items-center justify-center bg-black/50 sv-fade-in p-0 sm:p-4"
+      className="fixed inset-0 z-50 flex items-end sm:items-center justify-center bg-black/50 backdrop-blur-[2px] sv-fade-in p-0 sm:p-4"
       onClick={(e) => {
         if (e.target === e.currentTarget) onClose();
       }}
@@ -38,7 +38,7 @@ export const Modal: React.FC<ModalProps> = ({ open, onClose, title, size = 'md',
       aria-modal="true"
     >
       <div
-        className={`w-full ${widthClass} bg-surface text-text border border-border rounded-t-xl sm:rounded-lg shadow-xl max-h-[90vh] flex flex-col sv-slide-up`}
+        className={`w-full ${widthClass} bg-surface text-text border border-border rounded-t-xl sm:rounded-lg shadow-xl max-h-[90vh] flex flex-col sv-pop-in`}
       >
         {title && (
           <div className="flex items-center justify-between px-4 py-3 border-b border-border shrink-0">
@@ -46,7 +46,7 @@ export const Modal: React.FC<ModalProps> = ({ open, onClose, title, size = 'md',
             <button
               type="button"
               onClick={onClose}
-              className="p-1.5 rounded-md text-muted hover:text-text hover:bg-surface-2 cursor-pointer min-w-[36px] min-h-[36px] flex items-center justify-center"
+              className="p-1.5 rounded-md text-muted hover:text-text hover:bg-surface-2 transition-colors duration-150 cursor-pointer min-w-[36px] min-h-[36px] flex items-center justify-center"
               aria-label="Đóng"
             >
               <X className="w-4 h-4" />

@@ -552,7 +552,7 @@ export const Layout: React.FC<{ children: React.ReactNode; fullWidth?: boolean }
           <div className="flex items-center gap-1 shrink-0">
             <Link
               to="/search"
-              className="p-2 rounded-md text-muted hover:text-text hover:bg-surface-2 min-w-[40px] min-h-[40px] flex items-center justify-center"
+              className="p-2 rounded-md text-muted hover:text-text hover:bg-surface-2 min-w-[40px] min-h-[40px] flex items-center justify-center transition-colors duration-150 active:scale-95 motion-reduce:active:scale-100"
               aria-label={t('nav.search')}
             >
               <Search className="w-4 h-4" />
@@ -560,7 +560,7 @@ export const Layout: React.FC<{ children: React.ReactNode; fullWidth?: boolean }
             <button
               type="button"
               onClick={toggleLang}
-              className="px-2 py-1.5 rounded-md text-xs font-semibold text-muted hover:text-text hover:bg-surface-2 cursor-pointer min-h-[38px] min-w-[38px]"
+              className="px-2 py-1.5 rounded-md text-xs font-semibold text-muted hover:text-text hover:bg-surface-2 cursor-pointer min-h-[38px] min-w-[38px] transition-colors duration-150 active:scale-95 motion-reduce:active:scale-100"
               aria-label={t('nav.switchLang')}
             >
               {lang.toUpperCase()}
@@ -568,7 +568,7 @@ export const Layout: React.FC<{ children: React.ReactNode; fullWidth?: boolean }
             <button
               type="button"
               onClick={() => setWallpaperOpen(true)}
-              className="p-2 rounded-md text-muted hover:text-text hover:bg-surface-2 cursor-pointer min-w-[40px] min-h-[40px] flex items-center justify-center"
+              className="p-2 rounded-md text-muted hover:text-text hover:bg-surface-2 cursor-pointer min-w-[40px] min-h-[40px] flex items-center justify-center transition-colors duration-150 active:scale-95 motion-reduce:active:scale-100"
               aria-label={t('nav.wallpaper')}
             >
               <ImageIcon className="w-4 h-4" />
@@ -576,7 +576,7 @@ export const Layout: React.FC<{ children: React.ReactNode; fullWidth?: boolean }
             <button
               type="button"
               onClick={cycleTheme}
-              className="p-2 rounded-md text-muted hover:text-text hover:bg-surface-2 cursor-pointer min-w-[40px] min-h-[40px] flex items-center justify-center"
+              className="p-2 rounded-md text-muted hover:text-text hover:bg-surface-2 cursor-pointer min-w-[40px] min-h-[40px] flex items-center justify-center transition-colors duration-150 active:scale-95 motion-reduce:active:scale-100"
               aria-label={t('nav.switchTheme')}
             >
               {resolved === 'dark' ? <Sun className="w-4 h-4" /> : <Moon className="w-4 h-4" />}
@@ -590,7 +590,9 @@ export const Layout: React.FC<{ children: React.ReactNode; fullWidth?: boolean }
           fullWidth ? '' : 'max-w-7xl w-full mx-auto px-3 sm:px-6 py-5 sm:py-6'
         }`}
       >
-        {children}
+        <div key={loc.pathname} className="sv-page-in">
+          {children}
+        </div>
       </main>
 
       <WallpaperModal open={wallpaperOpen} onClose={() => setWallpaperOpen(false)} />
@@ -607,7 +609,7 @@ export const Layout: React.FC<{ children: React.ReactNode; fullWidth?: boolean }
             <Link
               key={item.to}
               to={item.to}
-              className={`flex flex-col items-center justify-center gap-0.5 text-[11px] font-medium min-h-[44px] ${
+              className={`flex flex-col items-center justify-center gap-0.5 text-[11px] font-medium min-h-[44px] transition-colors duration-150 active:scale-95 motion-reduce:active:scale-100 ${
                 active ? 'text-accent' : 'text-muted'
               }`}
             >

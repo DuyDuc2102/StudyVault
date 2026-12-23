@@ -46,7 +46,7 @@ export const ToastProvider: React.FC<{ children: React.ReactNode }> = ({ childre
         {items.map((item) => (
           <div
             key={item.id}
-            className="pointer-events-auto flex items-start gap-2.5 px-3.5 py-2.5 bg-surface border border-border rounded-md shadow-lg text-sm text-text sv-slide-up"
+            className="pointer-events-auto flex items-start gap-2.5 px-3.5 py-2.5 bg-surface border border-border rounded-md shadow-lg text-sm text-text sv-toast-in"
           >
             <span className="mt-0.5">{icons[item.kind]}</span>
             <span className="flex-1 leading-snug">{item.message}</span>

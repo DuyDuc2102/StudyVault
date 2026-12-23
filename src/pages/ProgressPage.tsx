@@ -54,7 +54,7 @@ export const ProgressPage: React.FC = () => {
         )}
       </div>
 
-      <div className="grid grid-cols-1 sm:grid-cols-3 gap-3">
+      <div className="grid grid-cols-1 sm:grid-cols-3 gap-3 sv-stagger">
         <div className="p-4 bg-surface border border-border rounded-lg">
           <div className="text-2xl font-semibold text-text">{progress.attempts.length}</div>
           <div className="text-xs text-muted mt-0.5">Lượt làm quiz</div>

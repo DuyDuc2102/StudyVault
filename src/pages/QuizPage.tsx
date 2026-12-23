@@ -716,7 +716,7 @@ export const QuizPage: React.FC = () => {
         </div>
 
         {/* Question card */}
-        <div className="bg-surface border border-border rounded-lg p-5 sm:p-7 space-y-5">
+        <div key={q.id} className="bg-surface border border-border rounded-lg p-5 sm:p-7 space-y-5 sv-fade-in">
           <div className="flex items-center justify-between gap-2 flex-wrap">
             <span className="text-xs font-medium text-muted">
               {entry.sectionTitle} · Câu {q.n}
@@ -770,7 +770,7 @@ export const QuizPage: React.FC = () => {
                         setAnswer(q.id, next, false);
                       }
                     }}
-                    className={`w-full text-left px-4 py-3 rounded-lg border flex items-start gap-3 transition-colors cursor-pointer min-h-[48px] ${cls}`}
+                    className={`w-full text-left px-4 py-3 rounded-lg border flex items-start gap-3 transition-all duration-150 active:scale-[0.99] motion-reduce:active:scale-100 cursor-pointer min-h-[48px] ${cls}`}
                   >
                     <span
                       className={`w-7 h-7 ${q.type === 'multiple' ? 'rounded-md' : 'rounded-full'} border flex items-center justify-center text-xs font-semibold shrink-0 mt-0.5 ${
@@ -813,7 +813,7 @@ export const QuizPage: React.FC = () => {
                     key={String(val)}
                     type="button"
                     onClick={() => setAnswer(q.id, val, session.mode === 'practice')}
-                    className={`p-4 rounded-lg border font-semibold text-base cursor-pointer min-h-[52px] transition-colors ${cls}`}
+                    className={`p-4 rounded-lg border font-semibold text-base cursor-pointer min-h-[52px] transition-all duration-150 active:scale-[0.99] motion-reduce:active:scale-100 ${cls}`}
                   >
                     {val ? 'Đúng' : 'Sai'}
                   </button>
@@ -843,7 +843,7 @@ export const QuizPage: React.FC = () => {
           {/* Instant feedback in practice mode */}
           {revealed && (
             <div
-              className={`p-4 rounded-lg border text-sm ${
+              className={`p-4 rounded-lg border text-sm sv-pop-in ${
                 grade === 'correct'
                   ? 'bg-success-soft border-success/40 text-success'
                   : 'bg-danger-soft border-danger/40 text-danger'

@@ -160,12 +160,12 @@ export const HomePage: React.FC = () => {
             <Clock className="w-4 h-4" />
             {t('home.recent')}
           </h2>
-          <div className="grid grid-cols-1 sm:grid-cols-3 gap-3">
+          <div className="grid grid-cols-1 sm:grid-cols-3 gap-3 sv-stagger">
             {recentItems.map((r) => (
               <Link
                 key={`${r.spaceSlug}/${r.itemSlug}`}
                 to={`/s/${r.spaceSlug}/${r.itemSlug}`}
-                className="flex items-center gap-3 p-3 bg-surface border border-border rounded-lg hover:border-accent/50 transition-colors"
+                className="flex items-center gap-3 p-3 bg-surface border border-border rounded-lg hover:border-accent/50 sv-card-lift"
               >
                 <span className="w-9 h-9 rounded-md bg-accent-soft text-accent-text flex items-center justify-center shrink-0">
                   {TYPE_ICONS[r.type]}
@@ -201,7 +201,7 @@ export const HomePage: React.FC = () => {
             }
           />
         ) : (
-          <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-4">
+          <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-4 sv-stagger">
             {visibleSpaces.map((space) => {
               const p = PALETTE[space.color] ?? PALETTE.indigo;
               const count = itemCountBySpace[space.id] ?? 0;
@@ -209,20 +209,22 @@ export const HomePage: React.FC = () => {
                 <Link
                   key={space.id}
                   to={`/s/${space.slug}`}
-                  className="group flex flex-col bg-surface border border-border rounded-lg overflow-hidden hover:border-accent/60 transition-colors"
+                  className="group flex flex-col bg-surface border border-border rounded-lg overflow-hidden hover:border-accent/60 sv-card-lift"
                 >
                   {isImageIcon(space.icon) ? (
                     <div className="relative h-44 border-b border-border overflow-hidden bg-surface-2">
                       <img
                         src={space.icon}
                         alt={space.title}
-                        className="absolute inset-0 w-full h-full object-cover object-center"
+                        className="absolute inset-0 w-full h-full object-cover object-center transition-transform duration-300 ease-out group-hover:scale-[1.03] motion-reduce:transition-none motion-reduce:group-hover:scale-100"
                       />
                       <div className="absolute top-3 right-3">{renderVisibilityBadge(space)}</div>
                     </div>
                   ) : (
                     <div className={`h-28 ${p.softBg} flex items-center justify-between px-5 border-b border-border`}>
-                      <SpaceIcon icon={space.icon} alt={space.title} className="text-4xl select-none" />
+                      <span className="transition-transform duration-200 ease-out group-hover:scale-110 motion-reduce:transition-none motion-reduce:group-hover:scale-100">
+                        <SpaceIcon icon={space.icon} alt={space.title} className="text-4xl select-none" />
+                      </span>
                       {renderVisibilityBadge(space)}
                     </div>
                   )}
@@ -235,7 +237,7 @@ export const HomePage: React.FC = () => {
                     </p>
                     <div className="mt-3 pt-3 border-t border-border flex items-center justify-between text-xs text-muted">
                       <span>{count} mục</span>
-                      <span className="font-medium text-accent-text">Mở →</span>
+                      <span className="font-medium text-accent-text inline-block transition-transform duration-150 group-hover:translate-x-0.5 motion-reduce:group-hover:translate-x-0">Mở →</span>
                     </div>
                   </div>
                 </Link>

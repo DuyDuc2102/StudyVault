@@ -208,10 +208,10 @@ export const SpacePage: React.FC = () => {
                       <Link
                         key={it.id}
                         to={`/s/${space.slug}/${it.slug}`}
-                        className="flex flex-col sm:flex-row sm:items-center justify-between gap-2 px-4 py-3.5 hover:bg-surface-2/60 transition-colors"
+                        className="group flex flex-col sm:flex-row sm:items-center justify-between gap-2 px-4 py-3.5 hover:bg-surface-2/60 transition-colors"
                       >
                         <div className="flex items-start gap-3 min-w-0">
-                          <span className="w-9 h-9 rounded-md bg-accent-soft text-accent-text flex items-center justify-center shrink-0 mt-0.5">
+                          <span className="w-9 h-9 rounded-md bg-accent-soft text-accent-text flex items-center justify-center shrink-0 mt-0.5 transition-transform duration-150 group-hover:scale-105 motion-reduce:transition-none">
                             {meta.icon}
                           </span>
                           <div className="min-w-0">

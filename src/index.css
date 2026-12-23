@@ -82,6 +82,7 @@
     font-family: "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
     -webkit-font-smoothing: antialiased;
     min-height: 100%;
+    transition: background-color 0.2s ease, color 0.2s ease;
   }
 
   * {
@@ -135,12 +136,27 @@
   to { opacity: 1; transform: translateX(0); }
 }
 
+@keyframes sv-page-in {
+  from { opacity: 0; transform: translateY(6px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+@keyframes sv-pop-in {
+  from { opacity: 0; transform: scale(0.97) translateY(4px); }
+  to { opacity: 1; transform: scale(1) translateY(0); }
+}
+
+@keyframes sv-toast-in {
+  from { opacity: 0; transform: translateY(8px) scale(0.98); }
+  to { opacity: 1; transform: translateY(0) scale(1); }
+}
+
 .sv-fade-in {
-  animation: sv-fade-in 0.16s ease-out;
+  animation: sv-fade-in 0.18s cubic-bezier(0.22, 1, 0.36, 1) both;
 }
 
 .sv-slide-up {
-  animation: sv-slide-up 0.2s ease-out;
+  animation: sv-slide-up 0.22s cubic-bezier(0.22, 1, 0.36, 1) both;
 }
 
 .sv-shake {
@@ -148,14 +164,60 @@
 }
 
 .sv-flyout-in {
-  animation: sv-flyout-in 0.16s ease-out;
+  animation: sv-flyout-in 0.18s cubic-bezier(0.22, 1, 0.36, 1) both;
+}
+
+.sv-page-in {
+  animation: sv-page-in 0.22s cubic-bezier(0.22, 1, 0.36, 1) both;
+}
+
+.sv-pop-in {
+  animation: sv-pop-in 0.18s cubic-bezier(0.22, 1, 0.36, 1) both;
+}
+
+.sv-toast-in {
+  animation: sv-toast-in 0.2s cubic-bezier(0.22, 1, 0.36, 1) both;
+}
+
+.sv-stagger > * {
+  animation: sv-page-in 0.24s cubic-bezier(0.22, 1, 0.36, 1) both;
+}
+.sv-stagger > *:nth-child(1) { animation-delay: 0ms; }
+.sv-stagger > *:nth-child(2) { animation-delay: 30ms; }
+.sv-stagger > *:nth-child(3) { animation-delay: 60ms; }
+.sv-stagger > *:nth-child(4) { animation-delay: 90ms; }
+.sv-stagger > *:nth-child(5) { animation-delay: 120ms; }
+.sv-stagger > *:nth-child(6) { animation-delay: 150ms; }
+.sv-stagger > *:nth-child(7) { animation-delay: 180ms; }
+.sv-stagger > *:nth-child(8) { animation-delay: 210ms; }
+.sv-stagger > *:nth-child(n+9) { animation-delay: 240ms; }
+
+.sv-card-lift {
+  transition: transform 0.18s cubic-bezier(0.22, 1, 0.36, 1), border-color 0.18s ease, box-shadow 0.18s ease;
+}
+
+.sv-card-lift:hover {
+  transform: translateY(-2px);
+  box-shadow: var(--shadow-md);
 }
 
 @media (prefers-reduced-motion: reduce) {
+  html,
+  body,
+  .sv-card-lift {
+    transition: none;
+  }
+  .sv-card-lift:hover {
+    transform: none;
+  }
   .sv-fade-in,
   .sv-slide-up,
   .sv-shake,
-  .sv-flyout-in {
+  .sv-flyout-in,
+  .sv-page-in,
+  .sv-pop-in,
+  .sv-toast-in,
+  .sv-stagger > * {
     animation: none;
   }
 }
