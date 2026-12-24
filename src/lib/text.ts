@@ -108,6 +108,71 @@ export function formatCorrectAnswer(question: QuizQuestion): string {
   return String(question.answer ?? '');
 }
 
+export interface FormattedChoice {
+  letter?: string;
+  text: string;
+}
+
+export function formatAnswerChoices(
+  question: QuizQuestion,
+  answer: UserAnswer | undefined,
+  optionOrder?: string[]
+): FormattedChoice[] {
+  if (!isAnswered(answer)) return [];
+
+  if (question.type === 'true_false') {
+    return [{ text: answer ? 'Đúng' : 'Sai' }];
+  }
+
+  if (question.type === 'short_text') {
+    if (Array.isArray(answer)) return answer.map((t) => ({ text: t }));
+    if (typeof answer === 'string') return [{ text: answer }];
+    return [];
+  }
+
+  if ((question.type === 'single' || question.type === 'multiple') && question.options) {
+    const orderedOptions = optionOrder?.length
+      ? optionOrder
+          .map((id) => question.options!.find((o) => o.id === id))
+          .filter((o): o is NonNullable<typeof o> => Boolean(o))
+      : question.options;
+
+    const selectedIds =
+      typeof answer === 'string' ? [answer] : Array.isArray(answer) ? [...new Set(answer)] : [];
+
+    const choices = selectedIds.map((id) => {
+      const idx = orderedOptions.findIndex((o) => o.id === id);
+      const opt = idx >= 0 ? orderedOptions[idx] : question.options!.find((o) => o.id === id);
+      return {
+        idx,
+        letter: idx >= 0 ? indexToLetter(idx) : undefined,
+        text: opt?.md ?? id,
+      };
+    });
+
+    if (question.type === 'multiple') {
+      choices.sort((a, b) => (a.idx === -1 ? Infinity : a.idx) - (b.idx === -1 ? Infinity : b.idx));
+    }
+
+    return choices.map(({ letter, text }) => (letter ? { letter, text } : { text }));
+  }
+
+  return [];
+}
+
+export function computeQuizStats(correct: number, wrong: number, skipped: number) {
+  const total = correct + wrong + skipped;
+  const answeredTotal = correct + wrong;
+  return {
+    total,
+    correctPct: total > 0 ? Math.round((correct / total) * 100) : 0,
+    wrongPct: total > 0 ? Math.round((wrong / total) * 100) : 0,
+    skippedPct: total > 0 ? Math.round((skipped / total) * 100) : 0,
+    answeredTotal,
+    answeredCorrectPct: answeredTotal > 0 ? Math.round((correct / answeredTotal) * 100) : 0,
+  };
+}
+
 export function formatDuration(seconds: number): string {
   const s = Math.max(0, Math.floor(seconds));
   const h = Math.floor(s / 3600);

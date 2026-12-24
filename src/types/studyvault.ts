@@ -14,7 +14,7 @@ export type ItemType = 'quiz' | 'lesson' | 'pdf' | 'html' | 'link';
 
 export type QuestionType = 'single' | 'multiple' | 'true_false' | 'short_text';
 
-export type QuizMode = 'practice' | 'exam';
+export type QuizMode = 'practice' | 'review' | 'exam';
 
 export type QuizModesAllowed = 'both' | 'practice' | 'exam';
 

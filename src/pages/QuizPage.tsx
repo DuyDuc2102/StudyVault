@@ -24,6 +24,8 @@ import { CommandPalette, type CommandItem } from '../components/ui/CommandPalett
 import { Modal } from '../components/ui/Modal';
 import { useNotify } from '../components/ui/Toast';
 import {
+  computeQuizStats,
+  formatAnswerChoices,
   formatCorrectAnswer,
   formatDuration,
   gradeQuestion,
@@ -35,6 +37,12 @@ import { useVaultStore } from '../store/useVaultStore';
 import type { QuizMode, QuizQuestion, QuizSession, UserAnswer } from '../types/studyvault';
 
 type ViewMode = 'setup' | 'play' | 'result' | 'answers';
+
+function getModeLabel(m: QuizMode): string {
+  if (m === 'exam') return 'Thi thử';
+  if (m === 'review') return 'Làm xong mới chấm';
+  return 'Luyện tập';
+}
 
 function shuffleArray<T>(arr: T[]): T[] {
   const copy = [...arr];
@@ -195,7 +203,8 @@ export const QuizPage: React.FC = () => {
         wrong,
         skipped,
         durationSec,
-        reviewFilter: 'all',
+        reviewFilter:
+          activeSession.mode === 'review' ? (wrong > 0 ? 'wrong' : skipped > 0 ? 'skipped' : 'all') : 'all',
       });
       setSession(null);
       setView('result');
@@ -465,7 +474,7 @@ export const QuizPage: React.FC = () => {
         {savedSession && (
           <div className="p-4 bg-accent-soft border border-accent/30 rounded-lg flex flex-col sm:flex-row sm:items-center justify-between gap-3">
             <div>
-              <div className="font-semibold text-sm text-accent-text">Bạn có bài làm dở ({savedSession.mode === 'exam' ? 'Thi thử' : 'Luyện tập'})</div>
+              <div className="font-semibold text-sm text-accent-text">Bạn có bài làm dở ({getModeLabel(savedSession.mode)})</div>
               <div className="text-xs text-muted mt-0.5">
                 Đã trả lời {Object.keys(savedSession.answers).length}/{savedSession.questionIds.length} câu
               </div>
@@ -526,7 +535,7 @@ export const QuizPage: React.FC = () => {
           {/* 2. Mode */}
           <div>
             <h2 className="text-sm font-semibold text-text mb-2.5">② Chọn chế độ</h2>
-            <div className="grid grid-cols-1 sm:grid-cols-2 gap-3">
+            <div className="grid grid-cols-1 sm:grid-cols-3 gap-3">
               {quiz.settings.modes !== 'exam' && (
                 <button
                   type="button"
@@ -537,6 +546,20 @@ export const QuizPage: React.FC = () => {
                 >
                   <div className="font-semibold text-sm text-text">Luyện tập</div>
                   <div className="text-xs text-muted mt-1">Chọn xong biết ngay đúng/sai và xem giải thích.</div>
+                </button>
+              )}
+              {quiz.settings.modes !== 'exam' && (
+                <button
+                  type="button"
+                  onClick={() => setMode('review')}
+                  className={`text-left p-4 rounded-lg border transition-colors cursor-pointer ${
+                    mode === 'review' ? 'bg-accent-soft border-accent' : 'bg-bg border-border hover:bg-surface-2'
+                  }`}
+                >
+                  <div className="font-semibold text-sm text-text">Làm xong mới chấm</div>
+                  <div className="text-xs text-muted mt-1">
+                    Không giới hạn giờ, ẩn đáp án khi làm. Nộp bài xong xem tỉ lệ đúng/sai và các câu làm sai.
+                  </div>
                 </button>
               )}
               {quiz.settings.modes !== 'practice' && (
@@ -937,10 +960,10 @@ export const QuizPage: React.FC = () => {
 
   // ----------------- VIEW: RESULT -----------------
   if (view === 'result' && lastResult) {
-    const total = lastResult.session.questionIds.length;
-    const pct = total > 0 ? Math.round((lastResult.correct / total) * 100) : 0;
+    const stats = computeQuizStats(lastResult.correct, lastResult.wrong, lastResult.skipped);
+    const total = stats.total;
     const showDetails =
-      lastResult.session.mode === 'practice' || quiz.settings.showExplanationInExam;
+      lastResult.session.mode !== 'exam' || quiz.settings.showExplanationInExam;
 
     const reviewRows = lastResult.session.questionIds
       .map((qid, idx) => {
@@ -958,23 +981,51 @@ export const QuizPage: React.FC = () => {
       return entry && gradeQuestion(entry.q, lastResult.session.answers[qid]) !== 'correct';
     });
 
+    const correctWidth = total > 0 ? (lastResult.correct / total) * 100 : 0;
+    const wrongWidth = total > 0 ? (lastResult.wrong / total) * 100 : 0;
+
     return (
       <div className="max-w-3xl mx-auto space-y-6">
         <div className="bg-surface border border-border rounded-lg p-6 text-center space-y-4">
-          <div className="text-sm text-muted font-medium">{item.title}</div>
-          <div className="text-5xl font-semibold text-accent">{pct}%</div>
-          <div className="grid grid-cols-2 sm:grid-cols-4 gap-3 pt-2">
+          <div className="flex flex-col items-center gap-1.5">
+            <div className="text-sm text-muted font-medium">{item.title}</div>
+            <Badge tone="info">{getModeLabel(lastResult.session.mode)}</Badge>
+          </div>
+          <div className="space-y-1">
+            <div className="text-5xl font-semibold text-accent">{stats.correctPct}%</div>
+            <div className="text-xs sm:text-sm text-muted">
+              Tỉ lệ đúng <span className="text-success font-medium">{stats.correctPct}%</span> · Tỉ lệ sai{' '}
+              <span className="text-danger font-medium">{stats.wrongPct}%</span>
+              {lastResult.skipped > 0 && (
+                <>
+                  {' '}
+                  · Bỏ trống <span className="font-medium text-text">{stats.skippedPct}%</span>
+                </>
+              )}
+            </div>
+          </div>
+
+          <div
+            className="h-3 w-full rounded-full overflow-hidden bg-surface-2 flex"
+            role="img"
+            aria-label={`Tỉ lệ đúng ${stats.correctPct}%, sai ${stats.wrongPct}%, bỏ trống ${stats.skippedPct}%`}
+          >
+            {correctWidth > 0 && <div className="bg-success h-full transition-all" style={{ width: `${correctWidth}%` }} />}
+            {wrongWidth > 0 && <div className="bg-danger h-full transition-all" style={{ width: `${wrongWidth}%` }} />}
+          </div>
+
+          <div className="grid grid-cols-2 sm:grid-cols-4 gap-3 pt-1">
             <div className="p-3 bg-success-soft rounded-md">
               <div className="text-xl font-semibold text-success">{lastResult.correct}</div>
-              <div className="text-xs text-muted">Đúng</div>
+              <div className="text-xs text-muted">Đúng · {stats.correctPct}%</div>
             </div>
             <div className="p-3 bg-danger-soft rounded-md">
               <div className="text-xl font-semibold text-danger">{lastResult.wrong}</div>
-              <div className="text-xs text-muted">Sai</div>
+              <div className="text-xs text-muted">Sai · {stats.wrongPct}%</div>
             </div>
             <div className="p-3 bg-surface-2 rounded-md">
               <div className="text-xl font-semibold text-text">{lastResult.skipped}</div>
-              <div className="text-xs text-muted">Bỏ trống</div>
+              <div className="text-xs text-muted">Bỏ trống · {stats.skippedPct}%</div>
             </div>
             <div className="p-3 bg-surface-2 rounded-md">
               <div className="text-xl font-semibold text-text font-mono">{formatDuration(lastResult.durationSec)}</div>
@@ -1001,8 +1052,8 @@ export const QuizPage: React.FC = () => {
           <section className="space-y-3">
             <div className="flex items-center justify-between flex-wrap gap-2">
               <h2 className="text-base font-semibold text-text">Xem lại đáp án</h2>
-              <div className="flex gap-1">
-                {(['all', 'wrong', 'skipped', 'correct'] as const).map((f) => (
+              <div className="flex flex-wrap gap-1">
+                {(['wrong', 'all', 'skipped', 'correct'] as const).map((f) => (
                   <button
                     key={f}
                     type="button"
@@ -1013,37 +1064,103 @@ export const QuizPage: React.FC = () => {
                         : 'bg-surface border-border text-muted'
                     }`}
                   >
-                    {{ all: 'Tất cả', wrong: 'Sai', skipped: 'Bỏ trống', correct: 'Đúng' }[f]}
+                    {
+                      {
+                        wrong: `Sai (${lastResult.wrong})`,
+                        all: `Tất cả (${total})`,
+                        skipped: `Bỏ trống (${lastResult.skipped})`,
+                        correct: `Đúng (${lastResult.correct})`,
+                      }[f]
+                    }
                   </button>
                 ))}
               </div>
             </div>
 
-            <div className="space-y-3">
-              {reviewRows.map((row) => (
-                <div key={row.q.id} className="p-4 bg-surface border border-border rounded-lg space-y-2">
-                  <div className="flex items-center justify-between gap-2">
-                    <span className="text-xs text-muted">
-                      #{row.idx + 1} · {row.sectionTitle}
-                    </span>
-                    <Badge tone={row.status === 'correct' ? 'success' : row.status === 'wrong' ? 'danger' : 'neutral'}>
-                      {row.status === 'correct' ? 'Đúng' : row.status === 'wrong' ? 'Sai' : 'Bỏ trống'}
-                    </Badge>
-                  </div>
-                  <div className="text-sm font-medium text-text">
-                    <Markdown content={row.q.stem} compact />
-                  </div>
-                  <div className="text-xs text-success font-medium">
-                    Đáp án đúng: {formatCorrectAnswer(row.q)}
-                  </div>
-                  {row.q.explanation && (
-                    <div className="text-xs text-muted pt-1 border-t border-border">
-                      <Markdown content={row.q.explanation} compact />
+            {reviewRows.length === 0 ? (
+              <div
+                className={`p-5 rounded-lg border text-center text-sm ${
+                  lastResult.reviewFilter === 'wrong'
+                    ? 'bg-success-soft border-success/30 text-success font-medium'
+                    : 'bg-surface border-border text-muted'
+                }`}
+              >
+                {lastResult.reviewFilter === 'wrong'
+                  ? 'Tuyệt vời! Bạn không làm sai câu nào.'
+                  : 'Không có câu hỏi nào trong mục này.'}
+              </div>
+            ) : (
+              <div className="space-y-3">
+                {reviewRows.map((row) => {
+                  const optionOrder = lastResult.session.optionOrders[row.q.id];
+                  const userChoices = formatAnswerChoices(row.q, row.userAns, optionOrder);
+                  const correctChoices = formatAnswerChoices(row.q, row.q.answer, optionOrder);
+                  const userBoxCls =
+                    row.status === 'wrong'
+                      ? 'bg-danger-soft text-danger border-danger/30'
+                      : row.status === 'correct'
+                      ? 'bg-success-soft text-success border-success/30'
+                      : 'bg-surface-2 text-muted border-border';
+
+                  return (
+                    <div key={row.q.id} className="p-4 bg-surface border border-border rounded-lg space-y-2.5">
+                      <div className="flex items-center justify-between gap-2">
+                        <span className="text-xs text-muted">
+                          #{row.idx + 1} · {row.sectionTitle} · Câu {row.q.n}
+                        </span>
+                        <Badge tone={row.status === 'correct' ? 'success' : row.status === 'wrong' ? 'danger' : 'neutral'}>
+                          {row.status === 'correct' ? 'Đúng' : row.status === 'wrong' ? 'Sai' : 'Bỏ trống'}
+                        </Badge>
+                      </div>
+                      <div className="text-sm font-medium text-text">
+                        <Markdown content={row.q.stem} compact />
+                      </div>
+                      <div className="grid grid-cols-1 gap-2 text-xs">
+                        <div className={`px-3 py-2 rounded-md border ${userBoxCls}`}>
+                          <div className="font-semibold mb-0.5">Bạn chọn</div>
+                          {userChoices.length === 0 ? (
+                            <span>Bỏ trống</span>
+                          ) : (
+                            <div className="space-y-1">
+                              {userChoices.map((c, i) => (
+                                <div key={i} className="flex items-start gap-1.5">
+                                  {c.letter && <span className="font-semibold shrink-0">{c.letter}.</span>}
+                                  <span className="flex-1">
+                                    <Markdown content={c.text} compact />
+                                  </span>
+                                </div>
+                              ))}
+                            </div>
+                          )}
+                        </div>
+                        <div className="px-3 py-2 rounded-md border bg-success-soft text-success border-success/30">
+                          <div className="font-semibold mb-0.5">Đáp án đúng</div>
+                          {correctChoices.length === 0 ? (
+                            <span>{formatCorrectAnswer(row.q)}</span>
+                          ) : (
+                            <div className="space-y-1">
+                              {correctChoices.map((c, i) => (
+                                <div key={i} className="flex items-start gap-1.5">
+                                  {c.letter && <span className="font-semibold shrink-0">{c.letter}.</span>}
+                                  <span className="flex-1">
+                                    <Markdown content={c.text} compact />
+                                  </span>
+                                </div>
+                              ))}
+                            </div>
+                          )}
+                        </div>
+                      </div>
+                      {row.q.explanation && (
+                        <div className="text-xs text-muted pt-2 border-t border-border">
+                          <Markdown content={row.q.explanation} compact />
+                        </div>
+                      )}
                     </div>
-                  )}
-                </div>
-              ))}
-            </div>
+                  );
+                })}
+              </div>
+            )}
           </section>
         )}
       </div>

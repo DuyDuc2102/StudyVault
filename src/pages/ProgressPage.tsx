@@ -91,7 +91,8 @@ export const ProgressPage: React.FC = () => {
                       <span className="font-medium text-muted">Quiz đã xoá</span>
                     )}
                     <div className="text-xs text-muted mt-0.5">
-                      {new Date(a.finishedAt).toLocaleString('vi-VN')} · {a.mode === 'exam' ? 'Thi thử' : 'Luyện tập'} ·{' '}
+                      {new Date(a.finishedAt).toLocaleString('vi-VN')} ·{' '}
+                      {a.mode === 'exam' ? 'Thi thử' : a.mode === 'review' ? 'Làm xong mới chấm' : 'Luyện tập'} ·{' '}
                       {formatDuration(a.durationSec)}
                     </div>
                   </div>
